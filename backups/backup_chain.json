@@ -1,0 +1,24 @@
+[
+  {
+    "name": "20261208_205008_full",
+    "type": "full",
+    "file": "20261208_205008_full.sql.gz.enc",
+    "sha256": "239547417790c36e9433bf24b795671c1cb62502f8dd7fa15a1f8d11fb6deb11",
+    "bytes": 2085988,
+    "created": "2026-12-08T20:50:10",
+    "last_batch": 4,
+    "last_audit": 23,
+    "loans": 9101
+  },
+  {
+    "name": "20261208_205432_incremental",
+    "type": "incremental",
+    "file": "20261208_205432_incremental.sql.gz.enc",
+    "sha256": "674fcd54361b1f40470b1a799bebc4978c769cca85b91430960115db3f456a7a",
+    "bytes": 295012,
+    "created": "2026-12-08T20:54:32",
+    "last_batch": 8,
+    "last_audit": 33,
+    "loans": 9208
+  }
+]

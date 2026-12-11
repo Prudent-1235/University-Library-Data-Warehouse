@@ -1,0 +1,1501 @@
+StudentID,FullName,Email,Department,Level,IntakeYear
+STU-2020-001,Ruth Uwase,stu.2020.001@students.univ.edu,Business,Undergraduate,2020
+STU-2021-001,Moses Uwimana,stu.2021.001@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2022-001,Claudine Ishimwe,stu.2022.001@students.univ.edu,Computer Science,Graduate,2022
+STU-2024-001,David Ishimwe,stu.2024.001@students.univ.edu,Law,Undergraduate,2024
+STU-2025-001,Claudine Mutoni,stu.2025.001@students.univ.edu,Computer Science,Graduate,2025
+STU-2022-002,Kevin Mugisha,stu.2022.002@students.univ.edu,Engineering,Graduate,2022
+STU-2022-003,Emmanuel Rukundo,stu.2022.003@students.univ.edu,Engineering,Graduate,2022
+STU-2025-002,Ange Habimana,stu.2025.002@students.univ.edu,Engineering,Undergraduate,2025
+STU-2024-002,Emmanuel Rukundo,stu.2024.002@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2023-001,Linda Niyonzima,stu.2023.001@students.univ.edu,Business,Undergraduate,2023
+STU-2020-002,Esther Uwase,stu.2020.002@students.univ.edu,Business,Undergraduate,2020
+STU-2021-002,Olivier Ndayisaba,stu.2021.002@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-004,Diane Mutoni,stu.2022.004@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2021-003,Clarisse Byiringiro,stu.2021.003@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-005,Olivier Twagira,stu.2022.005@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-003,Moses Nshuti,stu.2025.003@students.univ.edu,Computer Science,Graduate,2025
+STU-2024-003,Samuel Niyonzima,stu.2024.003@students.univ.edu,Law,Graduate,2024
+STU-2020-003,Aline Niyonzima,stu.2020.003@students.univ.edu,Business,Undergraduate,2020
+STU-2024-004,Aline Kamanzi,stu.2024.004@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2025-004,Claudine Mugisha,stu.2025.004@students.univ.edu,Law,Graduate,2025
+STU-2024-005,Eric Mutoni,stu.2024.005@students.univ.edu,Engineering,Graduate,2024
+STU-2024-006,Esther Uwimana,stu.2024.006@students.univ.edu,Engineering,Undergraduate,2024
+STU-2022-006,Linda Ishimwe,stu.2022.006@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2025-005,Fabrice Byiringiro,stu.2025.005@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2023-002,Ruth Mutoni,stu.2023.002@students.univ.edu,Computer Science,Graduate,2023
+STU-2020-004,Grace Twagira,stu.2020.004@students.univ.edu,Engineering,Undergraduate,2020
+STU-2020-005,Yves Ingabire,stu.2020.005@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2023-003,Divine Niyonzima,stu.2023.003@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2022-007,Kevin Niyonzima,stu.2022.007@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-007,Esther Mukamana,stu.2024.007@students.univ.edu,Education,Graduate,2024
+STU-2024-008,Diane Twagira,stu.2024.008@students.univ.edu,Education,Graduate,2024
+STU-2025-006,Sandrine Mutoni,stu.2025.006@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-009,Clarisse Niyonzima,stu.2024.009@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2024-010,Kevin Byiringiro,stu.2024.010@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2021-004,Brian Iradukunda,stu.2021.004@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-008,Eric Iradukunda,stu.2022.008@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2025-007,Grace Byiringiro,stu.2025.007@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2021-005,Jean Keza,stu.2021.005@students.univ.edu,Law,Undergraduate,2021
+STU-2020-006,David Mugisha,stu.2020.006@students.univ.edu,Education,Undergraduate,2020
+STU-2022-009,Kevin Nshuti,stu.2022.009@students.univ.edu,Business,Graduate,2022
+STU-2023-004,Jean Uwase,stu.2023.004@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2021-006,Ruth Ingabire,stu.2021.006@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2024-011,Ruth Uwase,stu.2024.011@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-010,Patrick Rukundo,stu.2022.010@students.univ.edu,Business,Undergraduate,2022
+STU-2025-008,Olivier Ishimwe,stu.2025.008@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2025-009,Esther Kamanzi,stu.2025.009@students.univ.edu,Education,Undergraduate,2025
+STU-2022-011,Patrick Gatete,stu.2022.011@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-012,Diane Kamanzi,stu.2024.012@students.univ.edu,Computer Science,Graduate,2024
+STU-2023-005,Brian Habimana,stu.2023.005@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2023-006,Aline Ndayisaba,stu.2023.006@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2021-007,Fabrice Kamanzi,stu.2021.007@students.univ.edu,Education,Undergraduate,2021
+STU-2020-007,Esther Niyonzima,stu.2020.007@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2020-008,Divine Niyonzima,stu.2020.008@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-007,Samuel Keza,stu.2023.007@students.univ.edu,Business,Graduate,2023
+STU-2023-008,Esther Gatete,stu.2023.008@students.univ.edu,Education,Undergraduate,2023
+STU-2023-009,Eric Rukundo,stu.2023.009@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-010,Clarisse Nshuti,stu.2023.010@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-013,Olivier Nshuti,stu.2024.013@students.univ.edu,Engineering,Undergraduate,2024
+STU-2020-009,Divine Habimana,stu.2020.009@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2020-010,Clarisse Habimana,stu.2020.010@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2024-014,Emmanuel Ishimwe,stu.2024.014@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2025-010,Aline Mugisha,stu.2025.010@students.univ.edu,Engineering,Undergraduate,2025
+STU-2022-012,Aline Iradukunda,stu.2022.012@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-011,Eric Rukundo,stu.2023.011@students.univ.edu,Business,Undergraduate,2023
+STU-2024-015,Olivier Mutoni,stu.2024.015@students.univ.edu,Computer Science,Graduate,2024
+STU-2021-008,Diane Nshuti,stu.2021.008@students.univ.edu,Engineering,Undergraduate,2021
+STU-2020-011,Eric Twagira,stu.2020.011@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2022-013,Ruth Byiringiro,stu.2022.013@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-016,Emmanuel Ndayisaba,stu.2024.016@students.univ.edu,Law,Undergraduate,2024
+STU-2021-009,Emmanuel Byiringiro,stu.2021.009@students.univ.edu,Education,Undergraduate,2021
+STU-2021-010,Brian Ndayisaba,stu.2021.010@students.univ.edu,Business,Undergraduate,2021
+STU-2024-017,Divine Niyonzima,stu.2024.017@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2024-018,Clarisse Gatete,stu.2024.018@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2020-012,Jean Ishimwe,stu.2020.012@students.univ.edu,Engineering,Undergraduate,2020
+STU-2024-019,Moses Mugisha,stu.2024.019@students.univ.edu,Computer Science,Graduate,2024
+STU-2022-014,Patrick Iradukunda,stu.2022.014@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-012,Esther Mugisha,stu.2023.012@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2020-013,Ange Niyonzima,stu.2020.013@students.univ.edu,Engineering,Undergraduate,2020
+STU-2025-011,Josiane Uwimana,stu.2025.011@students.univ.edu,Law,Graduate,2025
+STU-2024-020,Kevin Ndayisaba,stu.2024.020@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2021-011,Grace Twagira,stu.2021.011@students.univ.edu,Engineering,Undergraduate,2021
+STU-2024-021,Josiane Uwase,stu.2024.021@students.univ.edu,Law,Undergraduate,2024
+STU-2025-012,Olivier Mukamana,stu.2025.012@students.univ.edu,Education,Graduate,2025
+STU-2024-022,Kevin Uwimana,stu.2024.022@students.univ.edu,Engineering,Undergraduate,2024
+STU-2025-013,Brian Iradukunda,stu.2025.013@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-023,Josiane Gatete,stu.2024.023@students.univ.edu,Engineering,Graduate,2024
+STU-2025-014,Clarisse Rukundo,stu.2025.014@students.univ.edu,Education,Undergraduate,2025
+STU-2023-013,Claudine Twagira,stu.2023.013@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-014,Emmanuel Ingabire,stu.2023.014@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-015,Aline Byiringiro,stu.2023.015@students.univ.edu,Computer Science,Graduate,2023
+STU-2022-015,Aline Iradukunda,stu.2022.015@students.univ.edu,Computer Science,Graduate,2022
+STU-2021-012,Yves Gatete,stu.2021.012@students.univ.edu,Law,Undergraduate,2021
+STU-2020-014,Linda Uwase,stu.2020.014@students.univ.edu,Law,Undergraduate,2020
+STU-2022-016,Sandrine Uwase,stu.2022.016@students.univ.edu,Engineering,Graduate,2022
+STU-2022-017,Moses Mutoni,stu.2022.017@students.univ.edu,Engineering,Graduate,2022
+STU-2020-015,Brian Uwimana,stu.2020.015@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2022-018,Jean Mukamana,stu.2022.018@students.univ.edu,Law,Undergraduate,2022
+STU-2021-013,Esther Iradukunda,stu.2021.013@students.univ.edu,Business,Undergraduate,2021
+STU-2025-015,Fabrice Rukundo,stu.2025.015@students.univ.edu,Engineering,Undergraduate,2025
+STU-2024-024,Eric Ingabire,stu.2024.024@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2021-014,Ruth Kamanzi,stu.2021.014@students.univ.edu,Education,Undergraduate,2021
+STU-2023-016,Grace Mugisha,stu.2023.016@students.univ.edu,Business,Undergraduate,2023
+STU-2022-019,Emmanuel Ishimwe,stu.2022.019@students.univ.edu,Engineering,Graduate,2022
+STU-2022-020,Fabrice Gatete,stu.2022.020@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-017,Josiane Niyonzima,stu.2023.017@students.univ.edu,Law,Undergraduate,2023
+STU-2020-016,Clarisse Habimana,stu.2020.016@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2025-016,Esther Ingabire,stu.2025.016@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2025-017,Linda Mutoni,stu.2025.017@students.univ.edu,Business,Graduate,2025
+STU-2020-017,Grace Mugisha,stu.2020.017@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2021-015,Fabrice Ingabire,stu.2021.015@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2021-016,Emmanuel Uwimana,stu.2021.016@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2022-021,Divine Ndayisaba,stu.2022.021@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-018,Ange Ndayisaba,stu.2020.018@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2024-025,Sandrine Keza,stu.2024.025@students.univ.edu,Education,Undergraduate,2024
+STU-2022-022,Divine Iradukunda,stu.2022.022@students.univ.edu,Law,Graduate,2022
+STU-2021-017,Grace Mukamana,stu.2021.017@students.univ.edu,Engineering,Undergraduate,2021
+STU-2025-018,Diane Habimana,stu.2025.018@students.univ.edu,Education,Graduate,2025
+STU-2023-018,Diane Habimana,stu.2023.018@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2021-018,Patrick Keza,stu.2021.018@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2023-019,Josiane Ndayisaba,stu.2023.019@students.univ.edu,Law,Undergraduate,2023
+STU-2023-020,Fabrice Habimana,stu.2023.020@students.univ.edu,Law,Undergraduate,2023
+STU-2025-019,Yves Gatete,stu.2025.019@students.univ.edu,Engineering,Undergraduate,2025
+STU-2024-026,Claudine Keza,stu.2024.026@students.univ.edu,Business,Undergraduate,2024
+STU-2023-021,Kevin Keza,stu.2023.021@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-027,Divine Habimana,stu.2024.027@students.univ.edu,Business,Graduate,2024
+STU-2022-023,Grace Nshuti,stu.2022.023@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2024-028,Moses Uwimana,stu.2024.028@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2024-029,Ruth Mugisha,stu.2024.029@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2025-020,Claudine Ndayisaba,stu.2025.020@students.univ.edu,Education,Graduate,2025
+STU-2024-030,Diane Niyonzima,stu.2024.030@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-024,Ruth Iradukunda,stu.2022.024@students.univ.edu,Computer Science,Graduate,2022
+STU-2020-019,Olivier Mutoni,stu.2020.019@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2025-021,Esther Mugisha,stu.2025.021@students.univ.edu,Education,Undergraduate,2025
+STU-2023-022,Moses Uwimana,stu.2023.022@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-023,Divine Nshuti,stu.2023.023@students.univ.edu,Education,Graduate,2023
+STU-2020-020,Aline Mutoni,stu.2020.020@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2023-024,Josiane Twagira,stu.2023.024@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-031,Brian Twagira,stu.2024.031@students.univ.edu,Engineering,Undergraduate,2024
+STU-2022-025,Emmanuel Habimana,stu.2022.025@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-032,Josiane Habimana,stu.2024.032@students.univ.edu,Law,Graduate,2024
+STU-2025-022,Diane Habimana,stu.2025.022@students.univ.edu,Law,Graduate,2025
+STU-2024-033,Aline Mugisha,stu.2024.033@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2020-021,Emmanuel Ingabire,stu.2020.021@students.univ.edu,Business,Undergraduate,2020
+STU-2022-026,Claudine Mutoni,stu.2022.026@students.univ.edu,Education,Graduate,2022
+STU-2023-025,Olivier Niyonzima,stu.2023.025@students.univ.edu,Computer Science,Graduate,2023
+STU-2021-019,Clarisse Kamanzi,stu.2021.019@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2020-022,Grace Uwase,stu.2020.022@students.univ.edu,Business,Undergraduate,2020
+STU-2022-027,Grace Mukamana,stu.2022.027@students.univ.edu,Business,Undergraduate,2022
+STU-2023-026,Linda Keza,stu.2023.026@students.univ.edu,Business,Undergraduate,2023
+STU-2025-023,Diane Niyonzima,stu.2025.023@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-024,Sandrine Habimana,stu.2025.024@students.univ.edu,Business,Undergraduate,2025
+STU-2025-025,Eric Keza,stu.2025.025@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2022-028,Eric Nshuti,stu.2022.028@students.univ.edu,Law,Undergraduate,2022
+STU-2020-023,Clarisse Byiringiro,stu.2020.023@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2021-020,Brian Mutoni,stu.2021.020@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2020-024,Samuel Uwase,stu.2020.024@students.univ.edu,Law,Undergraduate,2020
+STU-2021-021,Ange Byiringiro,stu.2021.021@students.univ.edu,Business,Undergraduate,2021
+STU-2024-034,Patrick Gatete,stu.2024.034@students.univ.edu,Business,Undergraduate,2024
+STU-2024-035,Claudine Nshuti,stu.2024.035@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2024-036,Divine Kamanzi,stu.2024.036@students.univ.edu,Engineering,Graduate,2024
+STU-2022-029,Josiane Ingabire,stu.2022.029@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2020-025,Eric Iradukunda,stu.2020.025@students.univ.edu,Law,Undergraduate,2020
+STU-2025-026,Linda Uwimana,stu.2025.026@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2020-026,Samuel Byiringiro,stu.2020.026@students.univ.edu,Education,Undergraduate,2020
+STU-2023-027,Yves Rukundo,stu.2023.027@students.univ.edu,Engineering,Graduate,2023
+STU-2022-030,Eric Niyonzima,stu.2022.030@students.univ.edu,Education,Undergraduate,2022
+STU-2025-027,Divine Mutoni,stu.2025.027@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2023-028,Diane Byiringiro,stu.2023.028@students.univ.edu,Education,Undergraduate,2023
+STU-2020-027,Claudine Ishimwe,stu.2020.027@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-029,Emmanuel Twagira,stu.2023.029@students.univ.edu,Education,Graduate,2023
+STU-2022-031,Aline Mutoni,stu.2022.031@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2021-022,Ruth Gatete,stu.2021.022@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2020-028,Samuel Twagira,stu.2020.028@students.univ.edu,Engineering,Undergraduate,2020
+STU-2020-029,Samuel Gatete,stu.2020.029@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2021-023,Clarisse Ishimwe,stu.2021.023@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2025-028,Sandrine Mutoni,stu.2025.028@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2025-029,Divine Nshuti,stu.2025.029@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2025-030,Aline Ndayisaba,stu.2025.030@students.univ.edu,Business,Undergraduate,2025
+STU-2023-030,David Iradukunda,stu.2023.030@students.univ.edu,Engineering,Graduate,2023
+STU-2021-024,Aline Kamanzi,stu.2021.024@students.univ.edu,Education,Undergraduate,2021
+STU-2020-030,Eric Rukundo,stu.2020.030@students.univ.edu,Education,Undergraduate,2020
+STU-2024-037,Esther Gatete,stu.2024.037@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2023-031,Clarisse Iradukunda,stu.2023.031@students.univ.edu,Business,Undergraduate,2023
+STU-2025-031,Patrick Habimana,stu.2025.031@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2022-032,Emmanuel Iradukunda,stu.2022.032@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-033,Divine Twagira,stu.2022.033@students.univ.edu,Computer Science,Graduate,2022
+STU-2020-031,Brian Mugisha,stu.2020.031@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2021-025,Emmanuel Mutoni,stu.2021.025@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2025-032,Olivier Nshuti,stu.2025.032@students.univ.edu,Law,Graduate,2025
+STU-2021-026,Patrick Iradukunda,stu.2021.026@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2023-032,Clarisse Ndayisaba,stu.2023.032@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2022-034,Brian Gatete,stu.2022.034@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-035,Clarisse Uwase,stu.2022.035@students.univ.edu,Education,Undergraduate,2022
+STU-2024-038,Ruth Gatete,stu.2024.038@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2024-039,Clarisse Ingabire,stu.2024.039@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2020-032,Clarisse Mukamana,stu.2020.032@students.univ.edu,Business,Undergraduate,2020
+STU-2024-040,Samuel Twagira,stu.2024.040@students.univ.edu,Computer Science,Graduate,2024
+STU-2024-041,Kevin Nshuti,stu.2024.041@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2025-033,Samuel Mugisha,stu.2025.033@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2022-036,Grace Mugisha,stu.2022.036@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2024-042,Emmanuel Iradukunda,stu.2024.042@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-033,Aline Ishimwe,stu.2023.033@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2025-034,Samuel Uwase,stu.2025.034@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-043,Sandrine Mukamana,stu.2024.043@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2024-044,Diane Ndayisaba,stu.2024.044@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2025-035,Ruth Nshuti,stu.2025.035@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2021-027,Sandrine Mugisha,stu.2021.027@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2020-033,Aline Ingabire,stu.2020.033@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2022-037,Clarisse Ingabire,stu.2022.037@students.univ.edu,Engineering,Undergraduate,2022
+STU-2025-036,Jean Ishimwe,stu.2025.036@students.univ.edu,Business,Undergraduate,2025
+STU-2025-037,Olivier Niyonzima,stu.2025.037@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2024-045,Olivier Mutoni,stu.2024.045@students.univ.edu,Education,Undergraduate,2024
+STU-2023-034,Clarisse Habimana,stu.2023.034@students.univ.edu,Law,Undergraduate,2023
+STU-2025-038,Sandrine Uwimana,stu.2025.038@students.univ.edu,Business,Undergraduate,2025
+STU-2021-028,Sandrine Ingabire,stu.2021.028@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2025-039,Patrick Byiringiro,stu.2025.039@students.univ.edu,Education,Graduate,2025
+STU-2021-029,Linda Rukundo,stu.2021.029@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2022-038,Linda Ndayisaba,stu.2022.038@students.univ.edu,Business,Undergraduate,2022
+STU-2020-034,Patrick Twagira,stu.2020.034@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2021-030,Ruth Gatete,stu.2021.030@students.univ.edu,Business,Undergraduate,2021
+STU-2024-046,Emmanuel Nshuti,stu.2024.046@students.univ.edu,Business,Undergraduate,2024
+STU-2022-039,Ange Uwimana,stu.2022.039@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2023-035,Brian Uwimana,stu.2023.035@students.univ.edu,Education,Undergraduate,2023
+STU-2024-047,Diane Nshuti,stu.2024.047@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2025-040,Brian Uwase,stu.2025.040@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2022-040,Ruth Mutoni,stu.2022.040@students.univ.edu,Computer Science,Graduate,2022
+STU-2025-041,Clarisse Mugisha,stu.2025.041@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2022-041,Patrick Ndayisaba,stu.2022.041@students.univ.edu,Law,Undergraduate,2022
+STU-2023-036,David Iradukunda,stu.2023.036@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2021-031,Linda Habimana,stu.2021.031@students.univ.edu,Law,Undergraduate,2021
+STU-2021-032,Samuel Ingabire,stu.2021.032@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2023-037,Sandrine Niyonzima,stu.2023.037@students.univ.edu,Arts & Humanities,Graduate,2023
+STU-2024-048,Emmanuel Gatete,stu.2024.048@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-035,Sandrine Nshuti,stu.2020.035@students.univ.edu,Business,Undergraduate,2020
+STU-2025-042,Linda Niyonzima,stu.2025.042@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-043,Ruth Ndayisaba,stu.2025.043@students.univ.edu,Engineering,Undergraduate,2025
+STU-2023-038,Josiane Uwase,stu.2023.038@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2021-033,Divine Mukamana,stu.2021.033@students.univ.edu,Business,Undergraduate,2021
+STU-2020-036,Emmanuel Niyonzima,stu.2020.036@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2020-037,Olivier Kamanzi,stu.2020.037@students.univ.edu,Education,Undergraduate,2020
+STU-2021-034,Jean Uwase,stu.2021.034@students.univ.edu,Business,Undergraduate,2021
+STU-2025-044,Eric Mutoni,stu.2025.044@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2023-039,Josiane Byiringiro,stu.2023.039@students.univ.edu,Computer Science,Graduate,2023
+STU-2020-038,Patrick Byiringiro,stu.2020.038@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-040,Samuel Mutoni,stu.2023.040@students.univ.edu,Business,Undergraduate,2023
+STU-2024-049,Olivier Twagira,stu.2024.049@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-041,Ange Habimana,stu.2023.041@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-045,Samuel Iradukunda,stu.2025.045@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2023-042,Patrick Keza,stu.2023.042@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-050,Grace Mugisha,stu.2024.050@students.univ.edu,Engineering,Undergraduate,2024
+STU-2021-035,Kevin Uwase,stu.2021.035@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2023-043,Sandrine Kamanzi,stu.2023.043@students.univ.edu,Engineering,Undergraduate,2023
+STU-2021-036,Jean Niyonzima,stu.2021.036@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-042,Sandrine Nshuti,stu.2022.042@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-051,Ange Nshuti,stu.2024.051@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2021-037,Brian Niyonzima,stu.2021.037@students.univ.edu,Business,Undergraduate,2021
+STU-2020-039,Yves Niyonzima,stu.2020.039@students.univ.edu,Business,Undergraduate,2020
+STU-2021-038,Sandrine Rukundo,stu.2021.038@students.univ.edu,Education,Undergraduate,2021
+STU-2022-043,Ruth Uwase,stu.2022.043@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2020-040,Fabrice Nshuti,stu.2020.040@students.univ.edu,Education,Undergraduate,2020
+STU-2023-044,David Byiringiro,stu.2023.044@students.univ.edu,Engineering,Graduate,2023
+STU-2021-039,Patrick Mugisha,stu.2021.039@students.univ.edu,Business,Undergraduate,2021
+STU-2020-041,Jean Ndayisaba,stu.2020.041@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2022-044,Claudine Mukamana,stu.2022.044@students.univ.edu,Education,Undergraduate,2022
+STU-2023-045,Fabrice Twagira,stu.2023.045@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-046,Brian Twagira,stu.2025.046@students.univ.edu,Arts & Humanities,Graduate,2025
+STU-2024-052,Divine Uwimana,stu.2024.052@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-042,Kevin Iradukunda,stu.2020.042@students.univ.edu,Business,Undergraduate,2020
+STU-2024-053,Jean Mugisha,stu.2024.053@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-043,Ange Twagira,stu.2020.043@students.univ.edu,Business,Undergraduate,2020
+STU-2022-045,Samuel Ingabire,stu.2022.045@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-046,Eric Gatete,stu.2023.046@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-047,Aline Byiringiro,stu.2025.047@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-054,Grace Uwimana,stu.2024.054@students.univ.edu,Law,Undergraduate,2024
+STU-2023-047,Moses Rukundo,stu.2023.047@students.univ.edu,Education,Undergraduate,2023
+STU-2025-048,Claudine Habimana,stu.2025.048@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2023-048,Aline Mukamana,stu.2023.048@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-049,Patrick Uwimana,stu.2025.049@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-050,Grace Rukundo,stu.2025.050@students.univ.edu,Engineering,Undergraduate,2025
+STU-2025-051,Jean Uwimana,stu.2025.051@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2024-055,Ange Rukundo,stu.2024.055@students.univ.edu,Business,Undergraduate,2024
+STU-2023-049,Samuel Kamanzi,stu.2023.049@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-052,Grace Twagira,stu.2025.052@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-053,Ange Nshuti,stu.2025.053@students.univ.edu,Computer Science,Graduate,2025
+STU-2025-054,Olivier Mutoni,stu.2025.054@students.univ.edu,Engineering,Graduate,2025
+STU-2024-056,Olivier Nshuti,stu.2024.056@students.univ.edu,Arts & Humanities,Graduate,2024
+STU-2021-040,Josiane Mugisha,stu.2021.040@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2022-046,Divine Keza,stu.2022.046@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2023-050,Josiane Kamanzi,stu.2023.050@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-051,Emmanuel Kamanzi,stu.2023.051@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2020-044,Clarisse Mugisha,stu.2020.044@students.univ.edu,Education,Undergraduate,2020
+STU-2025-055,Diane Habimana,stu.2025.055@students.univ.edu,Law,Undergraduate,2025
+STU-2022-047,Grace Gatete,stu.2022.047@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2022-048,Yves Byiringiro,stu.2022.048@students.univ.edu,Engineering,Graduate,2022
+STU-2025-056,Clarisse Iradukunda,stu.2025.056@students.univ.edu,Education,Undergraduate,2025
+STU-2022-049,Yves Mugisha,stu.2022.049@students.univ.edu,Business,Graduate,2022
+STU-2021-041,Ange Ishimwe,stu.2021.041@students.univ.edu,Business,Undergraduate,2021
+STU-2024-057,Fabrice Twagira,stu.2024.057@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2023-052,Moses Rukundo,stu.2023.052@students.univ.edu,Engineering,Graduate,2023
+STU-2020-045,Clarisse Iradukunda,stu.2020.045@students.univ.edu,Business,Undergraduate,2020
+STU-2021-042,Samuel Uwimana,stu.2021.042@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-050,Grace Mutoni,stu.2022.050@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2021-043,Ruth Mugisha,stu.2021.043@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2025-057,Esther Ishimwe,stu.2025.057@students.univ.edu,Law,Undergraduate,2025
+STU-2021-044,Clarisse Ingabire,stu.2021.044@students.univ.edu,Education,Undergraduate,2021
+STU-2020-046,Jean Keza,stu.2020.046@students.univ.edu,Business,Undergraduate,2020
+STU-2022-051,Patrick Nshuti,stu.2022.051@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-053,Claudine Mukamana,stu.2023.053@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-058,Diane Mugisha,stu.2025.058@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2023-054,Fabrice Niyonzima,stu.2023.054@students.univ.edu,Arts & Humanities,Graduate,2023
+STU-2024-058,Moses Byiringiro,stu.2024.058@students.univ.edu,Computer Science,Graduate,2024
+STU-2024-059,Claudine Ingabire,stu.2024.059@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2024-060,David Kamanzi,stu.2024.060@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-052,Sandrine Niyonzima,stu.2022.052@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2025-059,Grace Mutoni,stu.2025.059@students.univ.edu,Business,Undergraduate,2025
+STU-2024-061,Yves Mutoni,stu.2024.061@students.univ.edu,Education,Undergraduate,2024
+STU-2020-047,Yves Ndayisaba,stu.2020.047@students.univ.edu,Business,Undergraduate,2020
+STU-2023-055,Divine Ishimwe,stu.2023.055@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-062,Josiane Uwase,stu.2024.062@students.univ.edu,Education,Graduate,2024
+STU-2023-056,Ruth Ishimwe,stu.2023.056@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2023-057,Fabrice Habimana,stu.2023.057@students.univ.edu,Business,Undergraduate,2023
+STU-2024-063,Fabrice Ingabire,stu.2024.063@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2024-064,Diane Habimana,stu.2024.064@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2023-058,Jean Habimana,stu.2023.058@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-060,Kevin Twagira,stu.2025.060@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2022-053,Olivier Byiringiro,stu.2022.053@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2020-048,Divine Mutoni,stu.2020.048@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2023-059,Linda Rukundo,stu.2023.059@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-060,Clarisse Rukundo,stu.2023.060@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-061,Eric Nshuti,stu.2025.061@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2020-049,Divine Mutoni,stu.2020.049@students.univ.edu,Engineering,Undergraduate,2020
+STU-2022-054,Diane Mutoni,stu.2022.054@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-061,Eric Mutoni,stu.2023.061@students.univ.edu,Engineering,Graduate,2023
+STU-2022-055,Sandrine Iradukunda,stu.2022.055@students.univ.edu,Law,Undergraduate,2022
+STU-2024-065,Eric Rukundo,stu.2024.065@students.univ.edu,Law,Undergraduate,2024
+STU-2022-056,Divine Gatete,stu.2022.056@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-066,Aline Ndayisaba,stu.2024.066@students.univ.edu,Engineering,Undergraduate,2024
+STU-2020-050,Kevin Uwimana,stu.2020.050@students.univ.edu,Business,Undergraduate,2020
+STU-2023-062,Divine Rukundo,stu.2023.062@students.univ.edu,Business,Undergraduate,2023
+STU-2021-045,Ruth Habimana,stu.2021.045@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2025-062,Emmanuel Ingabire,stu.2025.062@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2023-063,Kevin Keza,stu.2023.063@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2020-051,Sandrine Kamanzi,stu.2020.051@students.univ.edu,Law,Undergraduate,2020
+STU-2023-064,Brian Byiringiro,stu.2023.064@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2022-057,David Niyonzima,stu.2022.057@students.univ.edu,Business,Undergraduate,2022
+STU-2022-058,Claudine Keza,stu.2022.058@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2024-067,Claudine Byiringiro,stu.2024.067@students.univ.edu,Business,Undergraduate,2024
+STU-2025-063,Brian Rukundo,stu.2025.063@students.univ.edu,Business,Undergraduate,2025
+STU-2022-059,Esther Gatete,stu.2022.059@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-060,Eric Ishimwe,stu.2022.060@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2021-046,Patrick Niyonzima,stu.2021.046@students.univ.edu,Engineering,Undergraduate,2021
+STU-2023-065,Kevin Ishimwe,stu.2023.065@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2025-064,Ange Ingabire,stu.2025.064@students.univ.edu,Engineering,Undergraduate,2025
+STU-2025-065,Esther Uwase,stu.2025.065@students.univ.edu,Business,Undergraduate,2025
+STU-2023-066,Patrick Mukamana,stu.2023.066@students.univ.edu,Engineering,Graduate,2023
+STU-2022-061,Claudine Mugisha,stu.2022.061@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-068,Emmanuel Mugisha,stu.2024.068@students.univ.edu,Business,Undergraduate,2024
+STU-2020-052,Josiane Mugisha,stu.2020.052@students.univ.edu,Business,Undergraduate,2020
+STU-2022-062,Olivier Mukamana,stu.2022.062@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2023-067,Divine Gatete,stu.2023.067@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2025-066,Josiane Ishimwe,stu.2025.066@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2022-063,Ange Habimana,stu.2022.063@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2022-064,Moses Uwase,stu.2022.064@students.univ.edu,Business,Graduate,2022
+STU-2025-067,Emmanuel Gatete,stu.2025.067@students.univ.edu,Education,Undergraduate,2025
+STU-2025-068,Samuel Keza,stu.2025.068@students.univ.edu,Engineering,Undergraduate,2025
+STU-2023-068,Patrick Rukundo,stu.2023.068@students.univ.edu,Engineering,Undergraduate,2023
+STU-2022-065,Clarisse Twagira,stu.2022.065@students.univ.edu,Computer Science,Graduate,2022
+STU-2023-069,Olivier Gatete,stu.2023.069@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2022-066,Patrick Kamanzi,stu.2022.066@students.univ.edu,Education,Undergraduate,2022
+STU-2022-067,Brian Niyonzima,stu.2022.067@students.univ.edu,Business,Graduate,2022
+STU-2023-070,Kevin Uwase,stu.2023.070@students.univ.edu,Business,Undergraduate,2023
+STU-2022-068,Ange Mugisha,stu.2022.068@students.univ.edu,Engineering,Graduate,2022
+STU-2020-053,Patrick Mukamana,stu.2020.053@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2025-069,Emmanuel Iradukunda,stu.2025.069@students.univ.edu,Engineering,Undergraduate,2025
+STU-2023-071,Moses Mukamana,stu.2023.071@students.univ.edu,Law,Graduate,2023
+STU-2022-069,Divine Byiringiro,stu.2022.069@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-072,Esther Uwase,stu.2023.072@students.univ.edu,Law,Graduate,2023
+STU-2025-070,Moses Uwase,stu.2025.070@students.univ.edu,Engineering,Graduate,2025
+STU-2024-069,Samuel Ingabire,stu.2024.069@students.univ.edu,Engineering,Undergraduate,2024
+STU-2025-071,Linda Nshuti,stu.2025.071@students.univ.edu,Engineering,Graduate,2025
+STU-2023-073,David Uwase,stu.2023.073@students.univ.edu,Law,Undergraduate,2023
+STU-2024-070,Emmanuel Kamanzi,stu.2024.070@students.univ.edu,Engineering,Undergraduate,2024
+STU-2022-070,David Uwimana,stu.2022.070@students.univ.edu,Education,Undergraduate,2022
+STU-2020-054,Ruth Kamanzi,stu.2020.054@students.univ.edu,Business,Undergraduate,2020
+STU-2025-072,Fabrice Mutoni,stu.2025.072@students.univ.edu,Law,Undergraduate,2025
+STU-2023-074,Olivier Keza,stu.2023.074@students.univ.edu,Arts & Humanities,Graduate,2023
+STU-2022-071,Divine Mukamana,stu.2022.071@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2021-047,Josiane Uwimana,stu.2021.047@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2022-072,Moses Ishimwe,stu.2022.072@students.univ.edu,Education,Graduate,2022
+STU-2025-073,David Mutoni,stu.2025.073@students.univ.edu,Business,Graduate,2025
+STU-2024-071,Clarisse Habimana,stu.2024.071@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-055,Aline Ishimwe,stu.2020.055@students.univ.edu,Business,Undergraduate,2020
+STU-2024-072,Moses Gatete,stu.2024.072@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2023-075,Yves Uwimana,stu.2023.075@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2023-076,Kevin Habimana,stu.2023.076@students.univ.edu,Education,Graduate,2023
+STU-2025-074,Samuel Niyonzima,stu.2025.074@students.univ.edu,Education,Undergraduate,2025
+STU-2021-048,Sandrine Kamanzi,stu.2021.048@students.univ.edu,Business,Undergraduate,2021
+STU-2024-073,Linda Ndayisaba,stu.2024.073@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-077,Divine Kamanzi,stu.2023.077@students.univ.edu,Computer Science,Graduate,2023
+STU-2021-049,Linda Uwimana,stu.2021.049@students.univ.edu,Engineering,Undergraduate,2021
+STU-2023-078,Claudine Ingabire,stu.2023.078@students.univ.edu,Computer Science,Graduate,2023
+STU-2024-074,Esther Iradukunda,stu.2024.074@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2024-075,Eric Mutoni,stu.2024.075@students.univ.edu,Law,Undergraduate,2024
+STU-2023-079,Moses Ndayisaba,stu.2023.079@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-076,Moses Ingabire,stu.2024.076@students.univ.edu,Computer Science,Graduate,2024
+STU-2022-073,Brian Uwase,stu.2022.073@students.univ.edu,Law,Undergraduate,2022
+STU-2023-080,Linda Rukundo,stu.2023.080@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-077,Kevin Kamanzi,stu.2024.077@students.univ.edu,Business,Undergraduate,2024
+STU-2025-075,Fabrice Mutoni,stu.2025.075@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2024-078,Ange Mugisha,stu.2024.078@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-056,Clarisse Mukamana,stu.2020.056@students.univ.edu,Engineering,Undergraduate,2020
+STU-2022-074,Sandrine Iradukunda,stu.2022.074@students.univ.edu,Business,Graduate,2022
+STU-2025-076,Moses Twagira,stu.2025.076@students.univ.edu,Law,Undergraduate,2025
+STU-2024-079,Linda Rukundo,stu.2024.079@students.univ.edu,Business,Undergraduate,2024
+STU-2023-081,Moses Gatete,stu.2023.081@students.univ.edu,Law,Graduate,2023
+STU-2025-077,Esther Uwimana,stu.2025.077@students.univ.edu,Engineering,Undergraduate,2025
+STU-2022-075,Patrick Twagira,stu.2022.075@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-078,Patrick Uwimana,stu.2025.078@students.univ.edu,Computer Science,Graduate,2025
+STU-2023-082,Jean Rukundo,stu.2023.082@students.univ.edu,Business,Undergraduate,2023
+STU-2023-083,Diane Kamanzi,stu.2023.083@students.univ.edu,Education,Undergraduate,2023
+STU-2022-076,Brian Twagira,stu.2022.076@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-057,Patrick Ndayisaba,stu.2020.057@students.univ.edu,Business,Undergraduate,2020
+STU-2022-077,Linda Niyonzima,stu.2022.077@students.univ.edu,Law,Undergraduate,2022
+STU-2023-084,Emmanuel Gatete,stu.2023.084@students.univ.edu,Education,Undergraduate,2023
+STU-2023-085,Emmanuel Uwimana,stu.2023.085@students.univ.edu,Education,Undergraduate,2023
+STU-2024-080,Fabrice Ndayisaba,stu.2024.080@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2022-078,Olivier Kamanzi,stu.2022.078@students.univ.edu,Business,Graduate,2022
+STU-2022-079,Clarisse Uwimana,stu.2022.079@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2025-079,Josiane Habimana,stu.2025.079@students.univ.edu,Arts & Humanities,Graduate,2025
+STU-2020-058,Samuel Mugisha,stu.2020.058@students.univ.edu,Law,Undergraduate,2020
+STU-2024-081,Linda Niyonzima,stu.2024.081@students.univ.edu,Law,Undergraduate,2024
+STU-2020-059,Samuel Mukamana,stu.2020.059@students.univ.edu,Business,Undergraduate,2020
+STU-2024-082,Esther Habimana,stu.2024.082@students.univ.edu,Engineering,Graduate,2024
+STU-2023-086,Moses Mutoni,stu.2023.086@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2020-060,Esther Uwimana,stu.2020.060@students.univ.edu,Law,Undergraduate,2020
+STU-2023-087,Fabrice Mugisha,stu.2023.087@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2023-088,Diane Ingabire,stu.2023.088@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2023-089,Claudine Ndayisaba,stu.2023.089@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2023-090,Fabrice Keza,stu.2023.090@students.univ.edu,Engineering,Graduate,2023
+STU-2022-080,Diane Ndayisaba,stu.2022.080@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-083,Ruth Nshuti,stu.2024.083@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2021-050,Grace Rukundo,stu.2021.050@students.univ.edu,Education,Undergraduate,2021
+STU-2020-061,Sandrine Nshuti,stu.2020.061@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2020-062,Sandrine Mugisha,stu.2020.062@students.univ.edu,Education,Undergraduate,2020
+STU-2021-051,Aline Keza,stu.2021.051@students.univ.edu,Engineering,Undergraduate,2021
+STU-2025-080,Divine Mukamana,stu.2025.080@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-081,Patrick Nshuti,stu.2025.081@students.univ.edu,Engineering,Undergraduate,2025
+STU-2023-091,Samuel Niyonzima,stu.2023.091@students.univ.edu,Education,Undergraduate,2023
+STU-2021-052,Diane Byiringiro,stu.2021.052@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2021-053,Linda Byiringiro,stu.2021.053@students.univ.edu,Business,Undergraduate,2021
+STU-2024-084,Ange Byiringiro,stu.2024.084@students.univ.edu,Business,Undergraduate,2024
+STU-2021-054,Samuel Mutoni,stu.2021.054@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2022-081,Aline Mugisha,stu.2022.081@students.univ.edu,Education,Undergraduate,2022
+STU-2023-092,Yves Mukamana,stu.2023.092@students.univ.edu,Education,Undergraduate,2023
+STU-2024-085,Brian Gatete,stu.2024.085@students.univ.edu,Engineering,Undergraduate,2024
+STU-2020-063,Aline Ndayisaba,stu.2020.063@students.univ.edu,Engineering,Undergraduate,2020
+STU-2022-082,Esther Mukamana,stu.2022.082@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-086,Aline Uwase,stu.2024.086@students.univ.edu,Law,Undergraduate,2024
+STU-2023-093,Linda Iradukunda,stu.2023.093@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-094,Emmanuel Gatete,stu.2023.094@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-083,Kevin Ingabire,stu.2022.083@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2024-087,Jean Mutoni,stu.2024.087@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-084,Esther Uwimana,stu.2022.084@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2025-082,Patrick Niyonzima,stu.2025.082@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-083,Eric Uwimana,stu.2025.083@students.univ.edu,Engineering,Graduate,2025
+STU-2025-084,Kevin Keza,stu.2025.084@students.univ.edu,Engineering,Graduate,2025
+STU-2025-085,Brian Ishimwe,stu.2025.085@students.univ.edu,Education,Graduate,2025
+STU-2023-095,David Ishimwe,stu.2023.095@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2025-086,Sandrine Byiringiro,stu.2025.086@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2025-087,Moses Ingabire,stu.2025.087@students.univ.edu,Education,Undergraduate,2025
+STU-2023-096,Sandrine Rukundo,stu.2023.096@students.univ.edu,Law,Undergraduate,2023
+STU-2021-055,Olivier Mukamana,stu.2021.055@students.univ.edu,Engineering,Undergraduate,2021
+STU-2024-088,Patrick Mutoni,stu.2024.088@students.univ.edu,Engineering,Undergraduate,2024
+STU-2020-064,Aline Iradukunda,stu.2020.064@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2023-097,Emmanuel Ingabire,stu.2023.097@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-088,Claudine Uwase,stu.2025.088@students.univ.edu,Computer Science,Graduate,2025
+STU-2023-098,Clarisse Ishimwe,stu.2023.098@students.univ.edu,Arts & Humanities,Graduate,2023
+STU-2025-089,Patrick Habimana,stu.2025.089@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2020-065,Olivier Mugisha,stu.2020.065@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2022-085,Ange Kamanzi,stu.2022.085@students.univ.edu,Engineering,Undergraduate,2022
+STU-2025-090,Yves Mugisha,stu.2025.090@students.univ.edu,Education,Undergraduate,2025
+STU-2020-066,David Mugisha,stu.2020.066@students.univ.edu,Engineering,Undergraduate,2020
+STU-2025-091,Moses Habimana,stu.2025.091@students.univ.edu,Law,Undergraduate,2025
+STU-2023-099,Linda Uwase,stu.2023.099@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-092,Eric Habimana,stu.2025.092@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2023-100,Fabrice Keza,stu.2023.100@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2020-067,Ange Habimana,stu.2020.067@students.univ.edu,Engineering,Undergraduate,2020
+STU-2021-056,Yves Kamanzi,stu.2021.056@students.univ.edu,Law,Undergraduate,2021
+STU-2022-086,Samuel Ingabire,stu.2022.086@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2025-093,Claudine Uwase,stu.2025.093@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2022-087,Kevin Byiringiro,stu.2022.087@students.univ.edu,Law,Graduate,2022
+STU-2025-094,Moses Habimana,stu.2025.094@students.univ.edu,Education,Undergraduate,2025
+STU-2023-101,Moses Ishimwe,stu.2023.101@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-089,Divine Ingabire,stu.2024.089@students.univ.edu,Education,Graduate,2024
+STU-2020-068,Fabrice Habimana,stu.2020.068@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2020-069,Esther Habimana,stu.2020.069@students.univ.edu,Business,Undergraduate,2020
+STU-2022-088,Kevin Habimana,stu.2022.088@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2021-057,Jean Rukundo,stu.2021.057@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2024-090,Claudine Mukamana,stu.2024.090@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2021-058,Divine Ishimwe,stu.2021.058@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-089,Claudine Gatete,stu.2022.089@students.univ.edu,Education,Graduate,2022
+STU-2023-102,Ruth Byiringiro,stu.2023.102@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2021-059,Kevin Nshuti,stu.2021.059@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2024-091,Eric Twagira,stu.2024.091@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2025-095,Samuel Mukamana,stu.2025.095@students.univ.edu,Computer Science,Graduate,2025
+STU-2023-103,Ruth Rukundo,stu.2023.103@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2020-070,Sandrine Iradukunda,stu.2020.070@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-104,Aline Uwase,stu.2023.104@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-096,Moses Niyonzima,stu.2025.096@students.univ.edu,Engineering,Undergraduate,2025
+STU-2020-071,Jean Rukundo,stu.2020.071@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2022-090,Diane Niyonzima,stu.2022.090@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2022-091,Esther Niyonzima,stu.2022.091@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-105,Brian Habimana,stu.2023.105@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-106,Divine Iradukunda,stu.2023.106@students.univ.edu,Education,Undergraduate,2023
+STU-2021-060,Josiane Uwimana,stu.2021.060@students.univ.edu,Law,Undergraduate,2021
+STU-2023-107,Divine Keza,stu.2023.107@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2025-097,Eric Habimana,stu.2025.097@students.univ.edu,Business,Graduate,2025
+STU-2024-092,Patrick Mugisha,stu.2024.092@students.univ.edu,Education,Undergraduate,2024
+STU-2025-098,Kevin Gatete,stu.2025.098@students.univ.edu,Law,Undergraduate,2025
+STU-2025-099,Moses Ndayisaba,stu.2025.099@students.univ.edu,Engineering,Undergraduate,2025
+STU-2020-072,Fabrice Habimana,stu.2020.072@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2025-100,Jean Mugisha,stu.2025.100@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2020-073,Aline Ingabire,stu.2020.073@students.univ.edu,Business,Undergraduate,2020
+STU-2025-101,Moses Nshuti,stu.2025.101@students.univ.edu,Engineering,Undergraduate,2025
+STU-2022-092,Sandrine Gatete,stu.2022.092@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2021-061,Josiane Kamanzi,stu.2021.061@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-093,Brian Niyonzima,stu.2022.093@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-108,Olivier Ndayisaba,stu.2023.108@students.univ.edu,Business,Graduate,2023
+STU-2025-102,Patrick Habimana,stu.2025.102@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2025-103,Ange Mutoni,stu.2025.103@students.univ.edu,Engineering,Undergraduate,2025
+STU-2021-062,Josiane Kamanzi,stu.2021.062@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2025-104,Ange Rukundo,stu.2025.104@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2022-094,Fabrice Nshuti,stu.2022.094@students.univ.edu,Education,Undergraduate,2022
+STU-2020-074,Jean Ingabire,stu.2020.074@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2025-105,Ruth Mugisha,stu.2025.105@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2024-093,Patrick Habimana,stu.2024.093@students.univ.edu,Business,Graduate,2024
+STU-2023-109,Fabrice Rukundo,stu.2023.109@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-110,Clarisse Keza,stu.2023.110@students.univ.edu,Business,Graduate,2023
+STU-2022-095,Patrick Mutoni,stu.2022.095@students.univ.edu,Engineering,Undergraduate,2022
+STU-2022-096,Olivier Uwase,stu.2022.096@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2022-097,Moses Ingabire,stu.2022.097@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-111,Samuel Rukundo,stu.2023.111@students.univ.edu,Business,Undergraduate,2023
+STU-2022-098,Jean Byiringiro,stu.2022.098@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-099,Josiane Mugisha,stu.2022.099@students.univ.edu,Business,Undergraduate,2022
+STU-2023-112,Grace Kamanzi,stu.2023.112@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2021-063,Linda Ndayisaba,stu.2021.063@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2021-064,Aline Ishimwe,stu.2021.064@students.univ.edu,Education,Undergraduate,2021
+STU-2025-106,Brian Iradukunda,stu.2025.106@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2023-113,Moses Ndayisaba,stu.2023.113@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-094,Esther Ishimwe,stu.2024.094@students.univ.edu,Law,Undergraduate,2024
+STU-2023-114,Ruth Habimana,stu.2023.114@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2022-100,Fabrice Iradukunda,stu.2022.100@students.univ.edu,Business,Graduate,2022
+STU-2025-107,Samuel Gatete,stu.2025.107@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2022-101,Moses Mutoni,stu.2022.101@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-108,Diane Twagira,stu.2025.108@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2020-075,David Mugisha,stu.2020.075@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-115,Aline Nshuti,stu.2023.115@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-095,Esther Rukundo,stu.2024.095@students.univ.edu,Law,Graduate,2024
+STU-2021-065,Samuel Nshuti,stu.2021.065@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2025-109,Grace Rukundo,stu.2025.109@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2025-110,Sandrine Iradukunda,stu.2025.110@students.univ.edu,Law,Undergraduate,2025
+STU-2023-116,Sandrine Kamanzi,stu.2023.116@students.univ.edu,Education,Undergraduate,2023
+STU-2022-102,Eric Ishimwe,stu.2022.102@students.univ.edu,Computer Science,Graduate,2022
+STU-2022-103,Emmanuel Twagira,stu.2022.103@students.univ.edu,Education,Undergraduate,2022
+STU-2020-076,Linda Mutoni,stu.2020.076@students.univ.edu,Business,Undergraduate,2020
+STU-2023-117,Ange Iradukunda,stu.2023.117@students.univ.edu,Education,Graduate,2023
+STU-2022-104,Grace Keza,stu.2022.104@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-111,Josiane Keza,stu.2025.111@students.univ.edu,Education,Undergraduate,2025
+STU-2024-096,Grace Rukundo,stu.2024.096@students.univ.edu,Law,Undergraduate,2024
+STU-2025-112,Josiane Ndayisaba,stu.2025.112@students.univ.edu,Law,Undergraduate,2025
+STU-2023-118,Jean Rukundo,stu.2023.118@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-119,Brian Uwase,stu.2023.119@students.univ.edu,Law,Undergraduate,2023
+STU-2022-105,Jean Mutoni,stu.2022.105@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-097,Fabrice Mugisha,stu.2024.097@students.univ.edu,Education,Graduate,2024
+STU-2025-113,Yves Twagira,stu.2025.113@students.univ.edu,Education,Graduate,2025
+STU-2022-106,Aline Niyonzima,stu.2022.106@students.univ.edu,Business,Undergraduate,2022
+STU-2024-098,David Uwimana,stu.2024.098@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2025-114,Esther Twagira,stu.2025.114@students.univ.edu,Education,Undergraduate,2025
+STU-2023-120,Claudine Keza,stu.2023.120@students.univ.edu,Business,Undergraduate,2023
+STU-2020-077,Sandrine Gatete,stu.2020.077@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2023-121,Eric Iradukunda,stu.2023.121@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2023-122,Josiane Ndayisaba,stu.2023.122@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2024-099,Yves Rukundo,stu.2024.099@students.univ.edu,Education,Undergraduate,2024
+STU-2020-078,Ruth Gatete,stu.2020.078@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2021-066,Ruth Keza,stu.2021.066@students.univ.edu,Engineering,Undergraduate,2021
+STU-2024-100,Jean Habimana,stu.2024.100@students.univ.edu,Business,Undergraduate,2024
+STU-2023-123,Moses Iradukunda,stu.2023.123@students.univ.edu,Engineering,Graduate,2023
+STU-2021-067,Aline Ndayisaba,stu.2021.067@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2021-068,Olivier Uwimana,stu.2021.068@students.univ.edu,Business,Undergraduate,2021
+STU-2024-101,Yves Ishimwe,stu.2024.101@students.univ.edu,Business,Undergraduate,2024
+STU-2023-124,Olivier Habimana,stu.2023.124@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2024-102,Eric Nshuti,stu.2024.102@students.univ.edu,Engineering,Undergraduate,2024
+STU-2021-069,Samuel Ingabire,stu.2021.069@students.univ.edu,Education,Undergraduate,2021
+STU-2022-107,Ruth Byiringiro,stu.2022.107@students.univ.edu,Computer Science,Graduate,2022
+STU-2024-103,Jean Kamanzi,stu.2024.103@students.univ.edu,Computer Science,Graduate,2024
+STU-2021-070,David Mukamana,stu.2021.070@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2020-079,Claudine Habimana,stu.2020.079@students.univ.edu,Business,Undergraduate,2020
+STU-2022-108,Ange Mukamana,stu.2022.108@students.univ.edu,Law,Graduate,2022
+STU-2025-115,Josiane Mukamana,stu.2025.115@students.univ.edu,Computer Science,Graduate,2025
+STU-2025-116,Ruth Ndayisaba,stu.2025.116@students.univ.edu,Business,Undergraduate,2025
+STU-2025-117,Jean Byiringiro,stu.2025.117@students.univ.edu,Arts & Humanities,Graduate,2025
+STU-2024-104,Eric Habimana,stu.2024.104@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2023-125,Josiane Keza,stu.2023.125@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-105,Moses Ishimwe,stu.2024.105@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2024-106,Diane Rukundo,stu.2024.106@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2020-080,Aline Ishimwe,stu.2020.080@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2025-118,Brian Mugisha,stu.2025.118@students.univ.edu,Engineering,Graduate,2025
+STU-2023-126,Yves Byiringiro,stu.2023.126@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-127,Clarisse Rukundo,stu.2023.127@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2023-128,Esther Nshuti,stu.2023.128@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-109,Ruth Nshuti,stu.2022.109@students.univ.edu,Business,Graduate,2022
+STU-2021-071,Brian Ingabire,stu.2021.071@students.univ.edu,Law,Undergraduate,2021
+STU-2024-107,Jean Mutoni,stu.2024.107@students.univ.edu,Computer Science,Graduate,2024
+STU-2024-108,Moses Ndayisaba,stu.2024.108@students.univ.edu,Law,Undergraduate,2024
+STU-2022-110,Esther Mutoni,stu.2022.110@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2024-109,Fabrice Iradukunda,stu.2024.109@students.univ.edu,Business,Undergraduate,2024
+STU-2023-129,Divine Mutoni,stu.2023.129@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2023-130,Sandrine Uwimana,stu.2023.130@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-111,Josiane Ingabire,stu.2022.111@students.univ.edu,Natural Sciences,Graduate,2022
+STU-2025-119,Diane Byiringiro,stu.2025.119@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2024-110,David Ishimwe,stu.2024.110@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2021-072,Kevin Twagira,stu.2021.072@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2021-073,Sandrine Twagira,stu.2021.073@students.univ.edu,Law,Undergraduate,2021
+STU-2023-131,Linda Mukamana,stu.2023.131@students.univ.edu,Law,Undergraduate,2023
+STU-2025-120,Claudine Mukamana,stu.2025.120@students.univ.edu,Business,Undergraduate,2025
+STU-2025-121,David Uwimana,stu.2025.121@students.univ.edu,Law,Graduate,2025
+STU-2022-112,Moses Gatete,stu.2022.112@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2021-074,Moses Ingabire,stu.2021.074@students.univ.edu,Education,Undergraduate,2021
+STU-2023-132,Ruth Nshuti,stu.2023.132@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2022-113,Esther Twagira,stu.2022.113@students.univ.edu,Business,Graduate,2022
+STU-2022-114,Ruth Ndayisaba,stu.2022.114@students.univ.edu,Engineering,Graduate,2022
+STU-2022-115,Ruth Habimana,stu.2022.115@students.univ.edu,Education,Undergraduate,2022
+STU-2024-111,Olivier Twagira,stu.2024.111@students.univ.edu,Education,Undergraduate,2024
+STU-2024-112,Samuel Byiringiro,stu.2024.112@students.univ.edu,Computer Science,Graduate,2024
+STU-2023-133,Moses Twagira,stu.2023.133@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-122,Kevin Byiringiro,stu.2025.122@students.univ.edu,Law,Undergraduate,2025
+STU-2023-134,Aline Ishimwe,stu.2023.134@students.univ.edu,Business,Undergraduate,2023
+STU-2025-123,Jean Uwase,stu.2025.123@students.univ.edu,Business,Undergraduate,2025
+STU-2024-113,Ange Ingabire,stu.2024.113@students.univ.edu,Engineering,Graduate,2024
+STU-2022-116,Eric Mugisha,stu.2022.116@students.univ.edu,Law,Undergraduate,2022
+STU-2023-135,Claudine Kamanzi,stu.2023.135@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2025-124,Patrick Uwimana,stu.2025.124@students.univ.edu,Arts & Humanities,Graduate,2025
+STU-2022-117,Moses Kamanzi,stu.2022.117@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2024-114,Diane Mugisha,stu.2024.114@students.univ.edu,Engineering,Undergraduate,2024
+STU-2022-118,Ruth Uwimana,stu.2022.118@students.univ.edu,Business,Undergraduate,2022
+STU-2023-136,Claudine Twagira,stu.2023.136@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2024-115,Eric Gatete,stu.2024.115@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2025-125,Josiane Habimana,stu.2025.125@students.univ.edu,Law,Undergraduate,2025
+STU-2024-116,David Twagira,stu.2024.116@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2025-126,Emmanuel Twagira,stu.2025.126@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2021-075,Ange Iradukunda,stu.2021.075@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2022-119,Esther Uwimana,stu.2022.119@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-120,Ruth Mugisha,stu.2022.120@students.univ.edu,Business,Undergraduate,2022
+STU-2023-137,Ange Mutoni,stu.2023.137@students.univ.edu,Engineering,Graduate,2023
+STU-2023-138,Fabrice Ndayisaba,stu.2023.138@students.univ.edu,Education,Undergraduate,2023
+STU-2022-121,Yves Mugisha,stu.2022.121@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2023-139,Aline Kamanzi,stu.2023.139@students.univ.edu,Law,Graduate,2023
+STU-2023-140,Claudine Keza,stu.2023.140@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2022-122,Emmanuel Gatete,stu.2022.122@students.univ.edu,Engineering,Undergraduate,2022
+STU-2022-123,Clarisse Twagira,stu.2022.123@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2024-117,Brian Mukamana,stu.2024.117@students.univ.edu,Law,Undergraduate,2024
+STU-2020-081,Brian Mukamana,stu.2020.081@students.univ.edu,Engineering,Undergraduate,2020
+STU-2022-124,Kevin Keza,stu.2022.124@students.univ.edu,Natural Sciences,Graduate,2022
+STU-2022-125,Patrick Niyonzima,stu.2022.125@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2023-141,Patrick Nshuti,stu.2023.141@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-142,Brian Ishimwe,stu.2023.142@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2021-076,Jean Mutoni,stu.2021.076@students.univ.edu,Education,Undergraduate,2021
+STU-2020-082,Eric Byiringiro,stu.2020.082@students.univ.edu,Engineering,Undergraduate,2020
+STU-2020-083,Divine Twagira,stu.2020.083@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2025-127,Divine Ingabire,stu.2025.127@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2024-118,Patrick Kamanzi,stu.2024.118@students.univ.edu,Business,Undergraduate,2024
+STU-2020-084,Aline Ndayisaba,stu.2020.084@students.univ.edu,Engineering,Undergraduate,2020
+STU-2022-126,Josiane Ingabire,stu.2022.126@students.univ.edu,Arts & Humanities,Graduate,2022
+STU-2024-119,Eric Ingabire,stu.2024.119@students.univ.edu,Computer Science,Graduate,2024
+STU-2021-077,Sandrine Mugisha,stu.2021.077@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-127,Linda Uwimana,stu.2022.127@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-085,Samuel Twagira,stu.2020.085@students.univ.edu,Education,Undergraduate,2020
+STU-2023-143,Olivier Niyonzima,stu.2023.143@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-128,Ruth Ndayisaba,stu.2025.128@students.univ.edu,Computer Science,Graduate,2025
+STU-2021-078,Esther Iradukunda,stu.2021.078@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2025-129,Patrick Ishimwe,stu.2025.129@students.univ.edu,Engineering,Undergraduate,2025
+STU-2020-086,Grace Ishimwe,stu.2020.086@students.univ.edu,Business,Undergraduate,2020
+STU-2025-130,Patrick Byiringiro,stu.2025.130@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2022-128,Yves Twagira,stu.2022.128@students.univ.edu,Business,Graduate,2022
+STU-2020-087,Ange Niyonzima,stu.2020.087@students.univ.edu,Business,Undergraduate,2020
+STU-2024-120,Olivier Iradukunda,stu.2024.120@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2023-144,Claudine Ndayisaba,stu.2023.144@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-145,Sandrine Gatete,stu.2023.145@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2023-146,Kevin Mukamana,stu.2023.146@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-121,David Ishimwe,stu.2024.121@students.univ.edu,Business,Graduate,2024
+STU-2025-131,Samuel Twagira,stu.2025.131@students.univ.edu,Computer Science,Graduate,2025
+STU-2022-129,Linda Uwase,stu.2022.129@students.univ.edu,Education,Undergraduate,2022
+STU-2022-130,Jean Gatete,stu.2022.130@students.univ.edu,Engineering,Graduate,2022
+STU-2024-122,Josiane Iradukunda,stu.2024.122@students.univ.edu,Law,Undergraduate,2024
+STU-2020-088,Linda Iradukunda,stu.2020.088@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2022-131,Eric Ndayisaba,stu.2022.131@students.univ.edu,Law,Undergraduate,2022
+STU-2021-079,Ange Habimana,stu.2021.079@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2021-080,Ange Kamanzi,stu.2021.080@students.univ.edu,Education,Undergraduate,2021
+STU-2022-132,Yves Uwimana,stu.2022.132@students.univ.edu,Business,Graduate,2022
+STU-2021-081,Aline Ishimwe,stu.2021.081@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2022-133,Olivier Ishimwe,stu.2022.133@students.univ.edu,Engineering,Undergraduate,2022
+STU-2025-132,Esther Keza,stu.2025.132@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2021-082,Samuel Mugisha,stu.2021.082@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2024-123,Kevin Mukamana,stu.2024.123@students.univ.edu,Engineering,Graduate,2024
+STU-2023-147,Sandrine Ishimwe,stu.2023.147@students.univ.edu,Law,Graduate,2023
+STU-2025-133,Grace Habimana,stu.2025.133@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-134,Patrick Twagira,stu.2025.134@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2024-124,Yves Uwase,stu.2024.124@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2023-148,Linda Niyonzima,stu.2023.148@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2024-125,Claudine Mukamana,stu.2024.125@students.univ.edu,Education,Undergraduate,2024
+STU-2024-126,Moses Byiringiro,stu.2024.126@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2025-135,Jean Mukamana,stu.2025.135@students.univ.edu,Law,Undergraduate,2025
+STU-2023-149,Yves Byiringiro,stu.2023.149@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-136,Linda Niyonzima,stu.2025.136@students.univ.edu,Business,Graduate,2025
+STU-2022-134,Brian Ingabire,stu.2022.134@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-135,Aline Keza,stu.2022.135@students.univ.edu,Engineering,Undergraduate,2022
+STU-2022-136,Ruth Ndayisaba,stu.2022.136@students.univ.edu,Business,Undergraduate,2022
+STU-2020-089,Eric Niyonzima,stu.2020.089@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2024-127,Grace Mugisha,stu.2024.127@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2022-137,Patrick Kamanzi,stu.2022.137@students.univ.edu,Arts & Humanities,Graduate,2022
+STU-2024-128,Yves Niyonzima,stu.2024.128@students.univ.edu,Engineering,Undergraduate,2024
+STU-2024-129,Clarisse Iradukunda,stu.2024.129@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2025-137,Divine Byiringiro,stu.2025.137@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2023-150,Ange Keza,stu.2023.150@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-130,Linda Mutoni,stu.2024.130@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-138,Fabrice Ndayisaba,stu.2022.138@students.univ.edu,Law,Undergraduate,2022
+STU-2024-131,Aline Mutoni,stu.2024.131@students.univ.edu,Engineering,Undergraduate,2024
+STU-2022-139,Moses Habimana,stu.2022.139@students.univ.edu,Arts & Humanities,Graduate,2022
+STU-2022-140,Yves Uwase,stu.2022.140@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-090,Linda Niyonzima,stu.2020.090@students.univ.edu,Education,Undergraduate,2020
+STU-2021-083,Brian Mugisha,stu.2021.083@students.univ.edu,Engineering,Undergraduate,2021
+STU-2025-138,Ruth Niyonzima,stu.2025.138@students.univ.edu,Computer Science,Graduate,2025
+STU-2024-132,Olivier Ishimwe,stu.2024.132@students.univ.edu,Business,Undergraduate,2024
+STU-2021-084,Jean Uwimana,stu.2021.084@students.univ.edu,Business,Undergraduate,2021
+STU-2022-141,Moses Uwimana,stu.2022.141@students.univ.edu,Engineering,Undergraduate,2022
+STU-2022-142,David Niyonzima,stu.2022.142@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-091,Kevin Keza,stu.2020.091@students.univ.edu,Law,Undergraduate,2020
+STU-2025-139,Ange Mutoni,stu.2025.139@students.univ.edu,Law,Undergraduate,2025
+STU-2022-143,Moses Uwase,stu.2022.143@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-140,Samuel Nshuti,stu.2025.140@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2025-141,Yves Iradukunda,stu.2025.141@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-133,Diane Mutoni,stu.2024.133@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-144,Yves Uwimana,stu.2022.144@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-151,Linda Ingabire,stu.2023.151@students.univ.edu,Computer Science,Graduate,2023
+STU-2022-145,Kevin Gatete,stu.2022.145@students.univ.edu,Business,Undergraduate,2022
+STU-2025-142,Aline Twagira,stu.2025.142@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2021-085,Yves Ingabire,stu.2021.085@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2020-092,Jean Mugisha,stu.2020.092@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2023-152,Aline Mutoni,stu.2023.152@students.univ.edu,Business,Undergraduate,2023
+STU-2022-146,Yves Twagira,stu.2022.146@students.univ.edu,Business,Undergraduate,2022
+STU-2025-143,Grace Uwimana,stu.2025.143@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2025-144,Claudine Gatete,stu.2025.144@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-134,Claudine Byiringiro,stu.2024.134@students.univ.edu,Business,Undergraduate,2024
+STU-2025-145,Linda Ishimwe,stu.2025.145@students.univ.edu,Engineering,Graduate,2025
+STU-2020-093,Diane Nshuti,stu.2020.093@students.univ.edu,Education,Undergraduate,2020
+STU-2021-086,Patrick Iradukunda,stu.2021.086@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-147,David Kamanzi,stu.2022.147@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-153,Claudine Habimana,stu.2023.153@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2023-154,Patrick Mugisha,stu.2023.154@students.univ.edu,Business,Graduate,2023
+STU-2024-135,Yves Keza,stu.2024.135@students.univ.edu,Engineering,Graduate,2024
+STU-2020-094,Linda Twagira,stu.2020.094@students.univ.edu,Education,Undergraduate,2020
+STU-2024-136,Grace Uwimana,stu.2024.136@students.univ.edu,Business,Undergraduate,2024
+STU-2024-137,Moses Niyonzima,stu.2024.137@students.univ.edu,Business,Undergraduate,2024
+STU-2024-138,Divine Habimana,stu.2024.138@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2024-139,Claudine Rukundo,stu.2024.139@students.univ.edu,Education,Undergraduate,2024
+STU-2025-146,Sandrine Gatete,stu.2025.146@students.univ.edu,Business,Graduate,2025
+STU-2023-155,Diane Iradukunda,stu.2023.155@students.univ.edu,Engineering,Graduate,2023
+STU-2024-140,Jean Uwimana,stu.2024.140@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2021-087,David Niyonzima,stu.2021.087@students.univ.edu,Law,Undergraduate,2021
+STU-2020-095,Claudine Ndayisaba,stu.2020.095@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2025-147,Samuel Keza,stu.2025.147@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2023-156,Sandrine Uwimana,stu.2023.156@students.univ.edu,Education,Undergraduate,2023
+STU-2025-148,Ruth Ingabire,stu.2025.148@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2021-088,Clarisse Gatete,stu.2021.088@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2022-148,Sandrine Byiringiro,stu.2022.148@students.univ.edu,Law,Undergraduate,2022
+STU-2023-157,Patrick Uwase,stu.2023.157@students.univ.edu,Engineering,Undergraduate,2023
+STU-2021-089,Sandrine Iradukunda,stu.2021.089@students.univ.edu,Engineering,Undergraduate,2021
+STU-2024-141,Emmanuel Byiringiro,stu.2024.141@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-158,Divine Gatete,stu.2023.158@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-159,Diane Ndayisaba,stu.2023.159@students.univ.edu,Education,Undergraduate,2023
+STU-2023-160,Samuel Keza,stu.2023.160@students.univ.edu,Engineering,Undergraduate,2023
+STU-2021-090,Josiane Gatete,stu.2021.090@students.univ.edu,Business,Undergraduate,2021
+STU-2021-091,Kevin Rukundo,stu.2021.091@students.univ.edu,Engineering,Undergraduate,2021
+STU-2020-096,Yves Habimana,stu.2020.096@students.univ.edu,Education,Undergraduate,2020
+STU-2022-149,Patrick Niyonzima,stu.2022.149@students.univ.edu,Law,Undergraduate,2022
+STU-2020-097,Divine Ingabire,stu.2020.097@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2024-142,Yves Mukamana,stu.2024.142@students.univ.edu,Education,Undergraduate,2024
+STU-2022-150,Divine Niyonzima,stu.2022.150@students.univ.edu,Education,Undergraduate,2022
+STU-2023-161,Brian Niyonzima,stu.2023.161@students.univ.edu,Education,Graduate,2023
+STU-2024-143,Aline Ishimwe,stu.2024.143@students.univ.edu,Engineering,Undergraduate,2024
+STU-2025-149,Linda Uwase,stu.2025.149@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2023-162,Clarisse Mutoni,stu.2023.162@students.univ.edu,Business,Graduate,2023
+STU-2022-151,Clarisse Mukamana,stu.2022.151@students.univ.edu,Business,Undergraduate,2022
+STU-2023-163,Eric Twagira,stu.2023.163@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-144,Divine Twagira,stu.2024.144@students.univ.edu,Computer Science,Graduate,2024
+STU-2022-152,Yves Rukundo,stu.2022.152@students.univ.edu,Law,Graduate,2022
+STU-2020-098,Linda Ingabire,stu.2020.098@students.univ.edu,Engineering,Undergraduate,2020
+STU-2020-099,Olivier Mutoni,stu.2020.099@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2025-150,Emmanuel Uwimana,stu.2025.150@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2021-092,Diane Keza,stu.2021.092@students.univ.edu,Business,Undergraduate,2021
+STU-2024-145,Esther Ishimwe,stu.2024.145@students.univ.edu,Arts & Humanities,Graduate,2024
+STU-2023-164,Grace Mutoni,stu.2023.164@students.univ.edu,Law,Undergraduate,2023
+STU-2021-093,Olivier Ishimwe,stu.2021.093@students.univ.edu,Engineering,Undergraduate,2021
+STU-2023-165,Aline Iradukunda,stu.2023.165@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2020-100,David Nshuti,stu.2020.100@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2020-101,Esther Ingabire,stu.2020.101@students.univ.edu,Education,Undergraduate,2020
+STU-2021-094,Josiane Nshuti,stu.2021.094@students.univ.edu,Education,Undergraduate,2021
+STU-2025-151,Patrick Ingabire,stu.2025.151@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2023-166,Brian Rukundo,stu.2023.166@students.univ.edu,Education,Undergraduate,2023
+STU-2024-146,Olivier Mugisha,stu.2024.146@students.univ.edu,Business,Graduate,2024
+STU-2022-153,Emmanuel Rukundo,stu.2022.153@students.univ.edu,Engineering,Graduate,2022
+STU-2025-152,Emmanuel Niyonzima,stu.2025.152@students.univ.edu,Arts & Humanities,Graduate,2025
+STU-2024-147,Divine Gatete,stu.2024.147@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-102,Emmanuel Mugisha,stu.2020.102@students.univ.edu,Business,Undergraduate,2020
+STU-2023-167,Moses Mukamana,stu.2023.167@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2020-103,Esther Gatete,stu.2020.103@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2024-148,Ange Rukundo,stu.2024.148@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2021-095,Josiane Mugisha,stu.2021.095@students.univ.edu,Engineering,Undergraduate,2021
+STU-2020-104,Eric Ndayisaba,stu.2020.104@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2021-096,Jean Ishimwe,stu.2021.096@students.univ.edu,Engineering,Undergraduate,2021
+STU-2021-097,Linda Kamanzi,stu.2021.097@students.univ.edu,Business,Undergraduate,2021
+STU-2020-105,Brian Kamanzi,stu.2020.105@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2022-154,Clarisse Twagira,stu.2022.154@students.univ.edu,Education,Undergraduate,2022
+STU-2022-155,Clarisse Nshuti,stu.2022.155@students.univ.edu,Computer Science,Graduate,2022
+STU-2023-168,Ange Mutoni,stu.2023.168@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-153,Olivier Niyonzima,stu.2025.153@students.univ.edu,Education,Graduate,2025
+STU-2022-156,Esther Kamanzi,stu.2022.156@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2022-157,Ange Iradukunda,stu.2022.157@students.univ.edu,Business,Undergraduate,2022
+STU-2022-158,Esther Mutoni,stu.2022.158@students.univ.edu,Law,Undergraduate,2022
+STU-2025-154,Olivier Gatete,stu.2025.154@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-149,Samuel Rukundo,stu.2024.149@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2022-159,David Uwase,stu.2022.159@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-150,Esther Ingabire,stu.2024.150@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2025-155,Josiane Nshuti,stu.2025.155@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-156,Emmanuel Niyonzima,stu.2025.156@students.univ.edu,Law,Graduate,2025
+STU-2023-169,Esther Kamanzi,stu.2023.169@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2021-098,Claudine Ingabire,stu.2021.098@students.univ.edu,Business,Undergraduate,2021
+STU-2025-157,Patrick Nshuti,stu.2025.157@students.univ.edu,Law,Graduate,2025
+STU-2023-170,Olivier Habimana,stu.2023.170@students.univ.edu,Education,Graduate,2023
+STU-2023-171,Moses Iradukunda,stu.2023.171@students.univ.edu,Computer Science,Graduate,2023
+STU-2022-160,Fabrice Ndayisaba,stu.2022.160@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-151,Brian Habimana,stu.2024.151@students.univ.edu,Engineering,Undergraduate,2024
+STU-2024-152,Samuel Rukundo,stu.2024.152@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-106,Samuel Mukamana,stu.2020.106@students.univ.edu,Business,Undergraduate,2020
+STU-2021-099,Clarisse Nshuti,stu.2021.099@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2020-107,Linda Byiringiro,stu.2020.107@students.univ.edu,Business,Undergraduate,2020
+STU-2022-161,Aline Iradukunda,stu.2022.161@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2022-162,Eric Ingabire,stu.2022.162@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2023-172,Clarisse Nshuti,stu.2023.172@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-173,Diane Ishimwe,stu.2023.173@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2021-100,Eric Ingabire,stu.2021.100@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2023-174,Eric Nshuti,stu.2023.174@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2024-153,Divine Nshuti,stu.2024.153@students.univ.edu,Engineering,Undergraduate,2024
+STU-2020-108,Esther Mutoni,stu.2020.108@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2020-109,David Uwase,stu.2020.109@students.univ.edu,Engineering,Undergraduate,2020
+STU-2021-101,Brian Uwimana,stu.2021.101@students.univ.edu,Business,Undergraduate,2021
+STU-2022-163,Grace Mukamana,stu.2022.163@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-154,Josiane Rukundo,stu.2024.154@students.univ.edu,Business,Graduate,2024
+STU-2022-164,Samuel Nshuti,stu.2022.164@students.univ.edu,Business,Undergraduate,2022
+STU-2025-158,Emmanuel Byiringiro,stu.2025.158@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-159,David Ingabire,stu.2025.159@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2023-175,Clarisse Nshuti,stu.2023.175@students.univ.edu,Law,Undergraduate,2023
+STU-2024-155,David Ishimwe,stu.2024.155@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2023-176,Divine Nshuti,stu.2023.176@students.univ.edu,Engineering,Undergraduate,2023
+STU-2020-110,Brian Ndayisaba,stu.2020.110@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2025-160,Josiane Niyonzima,stu.2025.160@students.univ.edu,Education,Graduate,2025
+STU-2025-161,Emmanuel Mutoni,stu.2025.161@students.univ.edu,Business,Undergraduate,2025
+STU-2020-111,Ange Ingabire,stu.2020.111@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2025-162,Jean Uwase,stu.2025.162@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2022-165,Claudine Ishimwe,stu.2022.165@students.univ.edu,Business,Graduate,2022
+STU-2024-156,Esther Byiringiro,stu.2024.156@students.univ.edu,Engineering,Graduate,2024
+STU-2024-157,Diane Habimana,stu.2024.157@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2023-177,Patrick Rukundo,stu.2023.177@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2022-166,David Mugisha,stu.2022.166@students.univ.edu,Engineering,Undergraduate,2022
+STU-2020-112,Yves Ishimwe,stu.2020.112@students.univ.edu,Education,Undergraduate,2020
+STU-2024-158,Jean Niyonzima,stu.2024.158@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2022-167,Samuel Ingabire,stu.2022.167@students.univ.edu,Business,Undergraduate,2022
+STU-2021-102,David Twagira,stu.2021.102@students.univ.edu,Engineering,Undergraduate,2021
+STU-2020-113,Aline Byiringiro,stu.2020.113@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2023-178,Esther Byiringiro,stu.2023.178@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-159,Olivier Mugisha,stu.2024.159@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2024-160,Ruth Ishimwe,stu.2024.160@students.univ.edu,Computer Science,Graduate,2024
+STU-2021-103,Fabrice Iradukunda,stu.2021.103@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2022-168,Samuel Mutoni,stu.2022.168@students.univ.edu,Law,Undergraduate,2022
+STU-2023-179,Olivier Habimana,stu.2023.179@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2023-180,Fabrice Ingabire,stu.2023.180@students.univ.edu,Business,Graduate,2023
+STU-2023-181,Divine Rukundo,stu.2023.181@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-163,Emmanuel Niyonzima,stu.2025.163@students.univ.edu,Business,Graduate,2025
+STU-2025-164,Kevin Twagira,stu.2025.164@students.univ.edu,Law,Undergraduate,2025
+STU-2022-169,Fabrice Kamanzi,stu.2022.169@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2025-165,Claudine Uwase,stu.2025.165@students.univ.edu,Education,Undergraduate,2025
+STU-2024-161,Ruth Uwase,stu.2024.161@students.univ.edu,Education,Graduate,2024
+STU-2021-104,Clarisse Ishimwe,stu.2021.104@students.univ.edu,Engineering,Undergraduate,2021
+STU-2025-166,Jean Ishimwe,stu.2025.166@students.univ.edu,Engineering,Undergraduate,2025
+STU-2022-170,Aline Mutoni,stu.2022.170@students.univ.edu,Education,Undergraduate,2022
+STU-2020-114,Linda Mukamana,stu.2020.114@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2021-105,Ruth Ndayisaba,stu.2021.105@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2025-167,Fabrice Gatete,stu.2025.167@students.univ.edu,Business,Graduate,2025
+STU-2024-162,Jean Ingabire,stu.2024.162@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2024-163,Fabrice Kamanzi,stu.2024.163@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2022-171,Divine Twagira,stu.2022.171@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2025-168,Fabrice Gatete,stu.2025.168@students.univ.edu,Law,Graduate,2025
+STU-2025-169,David Kamanzi,stu.2025.169@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2023-182,Moses Mutoni,stu.2023.182@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2024-164,Claudine Byiringiro,stu.2024.164@students.univ.edu,Engineering,Undergraduate,2024
+STU-2024-165,Yves Twagira,stu.2024.165@students.univ.edu,Education,Graduate,2024
+STU-2023-183,Samuel Nshuti,stu.2023.183@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2024-166,Olivier Twagira,stu.2024.166@students.univ.edu,Business,Undergraduate,2024
+STU-2024-167,Yves Rukundo,stu.2024.167@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2021-106,Divine Uwimana,stu.2021.106@students.univ.edu,Law,Undergraduate,2021
+STU-2021-107,Clarisse Gatete,stu.2021.107@students.univ.edu,Education,Undergraduate,2021
+STU-2020-115,Ruth Mutoni,stu.2020.115@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2024-168,Brian Ingabire,stu.2024.168@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-184,Moses Habimana,stu.2023.184@students.univ.edu,Arts & Humanities,Graduate,2023
+STU-2023-185,Brian Iradukunda,stu.2023.185@students.univ.edu,Law,Graduate,2023
+STU-2024-169,Josiane Nshuti,stu.2024.169@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2020-116,Jean Mukamana,stu.2020.116@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2025-170,Esther Mutoni,stu.2025.170@students.univ.edu,Business,Undergraduate,2025
+STU-2022-172,Sandrine Twagira,stu.2022.172@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2024-170,David Mugisha,stu.2024.170@students.univ.edu,Law,Graduate,2024
+STU-2020-117,Patrick Mutoni,stu.2020.117@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2021-108,Linda Uwase,stu.2021.108@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2024-171,Grace Ingabire,stu.2024.171@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2024-172,Samuel Byiringiro,stu.2024.172@students.univ.edu,Arts & Humanities,Graduate,2024
+STU-2024-173,Grace Niyonzima,stu.2024.173@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-173,Divine Iradukunda,stu.2022.173@students.univ.edu,Arts & Humanities,Graduate,2022
+STU-2024-174,Olivier Niyonzima,stu.2024.174@students.univ.edu,Education,Graduate,2024
+STU-2024-175,David Mugisha,stu.2024.175@students.univ.edu,Engineering,Undergraduate,2024
+STU-2025-171,Brian Mutoni,stu.2025.171@students.univ.edu,Business,Undergraduate,2025
+STU-2024-176,Ange Ishimwe,stu.2024.176@students.univ.edu,Business,Graduate,2024
+STU-2022-174,Kevin Mugisha,stu.2022.174@students.univ.edu,Business,Undergraduate,2022
+STU-2025-172,Patrick Rukundo,stu.2025.172@students.univ.edu,Engineering,Undergraduate,2025
+STU-2023-186,Josiane Uwase,stu.2023.186@students.univ.edu,Law,Undergraduate,2023
+STU-2022-175,Claudine Ishimwe,stu.2022.175@students.univ.edu,Engineering,Graduate,2022
+STU-2025-173,Kevin Mukamana,stu.2025.173@students.univ.edu,Business,Graduate,2025
+STU-2021-109,Eric Ishimwe,stu.2021.109@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2021-110,Esther Iradukunda,stu.2021.110@students.univ.edu,Business,Undergraduate,2021
+STU-2025-174,David Nshuti,stu.2025.174@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2022-176,Moses Mugisha,stu.2022.176@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2021-111,Olivier Iradukunda,stu.2021.111@students.univ.edu,Engineering,Undergraduate,2021
+STU-2024-177,Linda Uwase,stu.2024.177@students.univ.edu,Law,Undergraduate,2024
+STU-2022-177,Patrick Niyonzima,stu.2022.177@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2020-118,Divine Mutoni,stu.2020.118@students.univ.edu,Engineering,Undergraduate,2020
+STU-2021-112,Olivier Mutoni,stu.2021.112@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-178,Ange Mukamana,stu.2022.178@students.univ.edu,Engineering,Graduate,2022
+STU-2023-187,Esther Uwase,stu.2023.187@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2023-188,Brian Niyonzima,stu.2023.188@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2021-113,Grace Twagira,stu.2021.113@students.univ.edu,Law,Undergraduate,2021
+STU-2024-178,Kevin Twagira,stu.2024.178@students.univ.edu,Engineering,Undergraduate,2024
+STU-2021-114,Clarisse Gatete,stu.2021.114@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2023-189,Olivier Kamanzi,stu.2023.189@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-190,Emmanuel Mukamana,stu.2023.190@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-179,Josiane Mutoni,stu.2022.179@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2020-119,Clarisse Uwase,stu.2020.119@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2024-179,Divine Nshuti,stu.2024.179@students.univ.edu,Business,Undergraduate,2024
+STU-2021-115,Fabrice Ishimwe,stu.2021.115@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2024-180,Jean Twagira,stu.2024.180@students.univ.edu,Engineering,Graduate,2024
+STU-2024-181,Grace Ishimwe,stu.2024.181@students.univ.edu,Education,Graduate,2024
+STU-2025-175,Kevin Ndayisaba,stu.2025.175@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2022-180,Jean Ishimwe,stu.2022.180@students.univ.edu,Engineering,Undergraduate,2022
+STU-2020-120,Divine Twagira,stu.2020.120@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2022-181,Clarisse Kamanzi,stu.2022.181@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2023-191,Ruth Keza,stu.2023.191@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-192,Ange Rukundo,stu.2023.192@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2023-193,Emmanuel Ndayisaba,stu.2023.193@students.univ.edu,Engineering,Graduate,2023
+STU-2022-182,Josiane Keza,stu.2022.182@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-176,Clarisse Uwase,stu.2025.176@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2022-183,Samuel Habimana,stu.2022.183@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2024-182,Divine Niyonzima,stu.2024.182@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2020-121,Ange Iradukunda,stu.2020.121@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2022-184,Moses Iradukunda,stu.2022.184@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2022-185,Sandrine Byiringiro,stu.2022.185@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2022-186,Olivier Ishimwe,stu.2022.186@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2021-116,Yves Uwase,stu.2021.116@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2023-194,Ruth Kamanzi,stu.2023.194@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2020-122,Emmanuel Uwimana,stu.2020.122@students.univ.edu,Business,Undergraduate,2020
+STU-2024-183,Grace Mutoni,stu.2024.183@students.univ.edu,Engineering,Graduate,2024
+STU-2024-184,Moses Ndayisaba,stu.2024.184@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2024-185,Grace Twagira,stu.2024.185@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2021-117,Patrick Rukundo,stu.2021.117@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2024-186,Sandrine Gatete,stu.2024.186@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2023-195,Claudine Kamanzi,stu.2023.195@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-177,Patrick Mukamana,stu.2025.177@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-187,Samuel Mukamana,stu.2024.187@students.univ.edu,Law,Undergraduate,2024
+STU-2024-188,Emmanuel Iradukunda,stu.2024.188@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2025-178,Divine Mukamana,stu.2025.178@students.univ.edu,Business,Undergraduate,2025
+STU-2023-196,Emmanuel Mukamana,stu.2023.196@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2022-187,Emmanuel Gatete,stu.2022.187@students.univ.edu,Business,Undergraduate,2022
+STU-2020-123,Diane Habimana,stu.2020.123@students.univ.edu,Business,Undergraduate,2020
+STU-2024-189,Jean Niyonzima,stu.2024.189@students.univ.edu,Engineering,Undergraduate,2024
+STU-2025-179,Moses Rukundo,stu.2025.179@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-180,David Uwase,stu.2025.180@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-181,Yves Mugisha,stu.2025.181@students.univ.edu,Computer Science,Graduate,2025
+STU-2025-182,Samuel Gatete,stu.2025.182@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2024-190,David Ndayisaba,stu.2024.190@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2025-183,Samuel Kamanzi,stu.2025.183@students.univ.edu,Business,Undergraduate,2025
+STU-2025-184,Samuel Nshuti,stu.2025.184@students.univ.edu,Computer Science,Graduate,2025
+STU-2025-185,Esther Kamanzi,stu.2025.185@students.univ.edu,Engineering,Graduate,2025
+STU-2023-197,Ange Iradukunda,stu.2023.197@students.univ.edu,Business,Graduate,2023
+STU-2022-188,Clarisse Ingabire,stu.2022.188@students.univ.edu,Law,Graduate,2022
+STU-2025-186,Eric Ishimwe,stu.2025.186@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2021-118,Fabrice Rukundo,stu.2021.118@students.univ.edu,Business,Undergraduate,2021
+STU-2021-119,Yves Mugisha,stu.2021.119@students.univ.edu,Business,Undergraduate,2021
+STU-2024-191,Esther Gatete,stu.2024.191@students.univ.edu,Law,Undergraduate,2024
+STU-2025-187,Ange Nshuti,stu.2025.187@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-188,Josiane Habimana,stu.2025.188@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2023-198,Ruth Ishimwe,stu.2023.198@students.univ.edu,Arts & Humanities,Graduate,2023
+STU-2025-189,Josiane Ndayisaba,stu.2025.189@students.univ.edu,Law,Undergraduate,2025
+STU-2023-199,Ruth Uwase,stu.2023.199@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2021-120,Aline Mukamana,stu.2021.120@students.univ.edu,Business,Undergraduate,2021
+STU-2024-192,Ange Habimana,stu.2024.192@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-189,Sandrine Gatete,stu.2022.189@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-190,David Kamanzi,stu.2025.190@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-191,Patrick Twagira,stu.2025.191@students.univ.edu,Law,Undergraduate,2025
+STU-2023-200,Divine Iradukunda,stu.2023.200@students.univ.edu,Law,Undergraduate,2023
+STU-2023-201,Divine Rukundo,stu.2023.201@students.univ.edu,Computer Science,Graduate,2023
+STU-2022-190,David Ndayisaba,stu.2022.190@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2024-193,Olivier Nshuti,stu.2024.193@students.univ.edu,Arts & Humanities,Graduate,2024
+STU-2025-192,Samuel Byiringiro,stu.2025.192@students.univ.edu,Education,Undergraduate,2025
+STU-2025-193,Claudine Byiringiro,stu.2025.193@students.univ.edu,Computer Science,Graduate,2025
+STU-2022-191,Ruth Gatete,stu.2022.191@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-194,Olivier Mutoni,stu.2025.194@students.univ.edu,Business,Undergraduate,2025
+STU-2020-124,Divine Keza,stu.2020.124@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2024-194,Patrick Ingabire,stu.2024.194@students.univ.edu,Education,Undergraduate,2024
+STU-2023-202,Clarisse Iradukunda,stu.2023.202@students.univ.edu,Law,Undergraduate,2023
+STU-2021-121,Jean Kamanzi,stu.2021.121@students.univ.edu,Business,Undergraduate,2021
+STU-2022-192,Emmanuel Twagira,stu.2022.192@students.univ.edu,Law,Undergraduate,2022
+STU-2020-125,Fabrice Mutoni,stu.2020.125@students.univ.edu,Education,Undergraduate,2020
+STU-2023-203,Claudine Ingabire,stu.2023.203@students.univ.edu,Business,Undergraduate,2023
+STU-2025-195,Brian Ingabire,stu.2025.195@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2021-122,Samuel Uwase,stu.2021.122@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2022-193,Patrick Byiringiro,stu.2022.193@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2025-196,Samuel Ingabire,stu.2025.196@students.univ.edu,Business,Undergraduate,2025
+STU-2020-126,Linda Ishimwe,stu.2020.126@students.univ.edu,Law,Undergraduate,2020
+STU-2024-195,Yves Ndayisaba,stu.2024.195@students.univ.edu,Business,Undergraduate,2024
+STU-2022-194,Samuel Uwimana,stu.2022.194@students.univ.edu,Computer Science,Graduate,2022
+STU-2024-196,Divine Twagira,stu.2024.196@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2023-204,Clarisse Mugisha,stu.2023.204@students.univ.edu,Computer Science,Graduate,2023
+STU-2025-197,Ange Habimana,stu.2025.197@students.univ.edu,Law,Graduate,2025
+STU-2023-205,Ruth Nshuti,stu.2023.205@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-206,Eric Mukamana,stu.2023.206@students.univ.edu,Business,Graduate,2023
+STU-2023-207,Divine Rukundo,stu.2023.207@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2023-208,Linda Habimana,stu.2023.208@students.univ.edu,Business,Undergraduate,2023
+STU-2021-123,Josiane Ndayisaba,stu.2021.123@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2022-195,Divine Gatete,stu.2022.195@students.univ.edu,Business,Undergraduate,2022
+STU-2025-198,Olivier Twagira,stu.2025.198@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2022-196,Yves Kamanzi,stu.2022.196@students.univ.edu,Business,Graduate,2022
+STU-2021-124,Olivier Uwase,stu.2021.124@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2025-199,Fabrice Habimana,stu.2025.199@students.univ.edu,Education,Undergraduate,2025
+STU-2020-127,Olivier Mukamana,stu.2020.127@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2021-125,Clarisse Twagira,stu.2021.125@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2021-126,Patrick Uwimana,stu.2021.126@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2020-128,Olivier Ndayisaba,stu.2020.128@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2023-209,Moses Ishimwe,stu.2023.209@students.univ.edu,Engineering,Undergraduate,2023
+STU-2021-127,Samuel Keza,stu.2021.127@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-197,Grace Mutoni,stu.2022.197@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2020-129,David Uwimana,stu.2020.129@students.univ.edu,Education,Undergraduate,2020
+STU-2024-197,Josiane Ingabire,stu.2024.197@students.univ.edu,Engineering,Undergraduate,2024
+STU-2024-198,Patrick Ndayisaba,stu.2024.198@students.univ.edu,Engineering,Graduate,2024
+STU-2025-200,Fabrice Mutoni,stu.2025.200@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2023-210,Grace Niyonzima,stu.2023.210@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2021-128,Patrick Ndayisaba,stu.2021.128@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2023-211,Emmanuel Ndayisaba,stu.2023.211@students.univ.edu,Business,Undergraduate,2023
+STU-2020-130,Sandrine Uwimana,stu.2020.130@students.univ.edu,Business,Undergraduate,2020
+STU-2025-201,Ruth Kamanzi,stu.2025.201@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2022-198,David Mutoni,stu.2022.198@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2020-131,Divine Keza,stu.2020.131@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2022-199,Olivier Ishimwe,stu.2022.199@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2021-129,Josiane Byiringiro,stu.2021.129@students.univ.edu,Business,Undergraduate,2021
+STU-2025-202,Patrick Nshuti,stu.2025.202@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2024-199,Aline Ingabire,stu.2024.199@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2023-212,Brian Iradukunda,stu.2023.212@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2021-130,Moses Kamanzi,stu.2021.130@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2023-213,Brian Niyonzima,stu.2023.213@students.univ.edu,Education,Undergraduate,2023
+STU-2021-131,Claudine Nshuti,stu.2021.131@students.univ.edu,Engineering,Undergraduate,2021
+STU-2025-203,Ange Habimana,stu.2025.203@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2024-200,Jean Niyonzima,stu.2024.200@students.univ.edu,Business,Graduate,2024
+STU-2022-200,Samuel Twagira,stu.2022.200@students.univ.edu,Business,Undergraduate,2022
+STU-2024-201,Eric Uwase,stu.2024.201@students.univ.edu,Engineering,Undergraduate,2024
+STU-2024-202,Ange Ishimwe,stu.2024.202@students.univ.edu,Business,Graduate,2024
+STU-2020-132,Grace Habimana,stu.2020.132@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2023-214,Divine Ingabire,stu.2023.214@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2023-215,Grace Mutoni,stu.2023.215@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2025-204,Kevin Iradukunda,stu.2025.204@students.univ.edu,Education,Undergraduate,2025
+STU-2025-205,Emmanuel Uwimana,stu.2025.205@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2024-203,Josiane Ingabire,stu.2024.203@students.univ.edu,Arts & Humanities,Graduate,2024
+STU-2021-132,Diane Ishimwe,stu.2021.132@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2023-216,Patrick Uwase,stu.2023.216@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2023-217,Eric Gatete,stu.2023.217@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2024-204,Sandrine Rukundo,stu.2024.204@students.univ.edu,Education,Undergraduate,2024
+STU-2025-206,Josiane Twagira,stu.2025.206@students.univ.edu,Law,Undergraduate,2025
+STU-2023-218,Divine Twagira,stu.2023.218@students.univ.edu,Business,Undergraduate,2023
+STU-2025-207,Josiane Ingabire,stu.2025.207@students.univ.edu,Education,Undergraduate,2025
+STU-2021-133,Ruth Twagira,stu.2021.133@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2024-205,Patrick Keza,stu.2024.205@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2020-133,Linda Byiringiro,stu.2020.133@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2024-206,Esther Twagira,stu.2024.206@students.univ.edu,Education,Undergraduate,2024
+STU-2020-134,Kevin Gatete,stu.2020.134@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2020-135,Samuel Twagira,stu.2020.135@students.univ.edu,Education,Undergraduate,2020
+STU-2023-219,Emmanuel Niyonzima,stu.2023.219@students.univ.edu,Education,Graduate,2023
+STU-2021-134,Josiane Uwimana,stu.2021.134@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2025-208,Olivier Byiringiro,stu.2025.208@students.univ.edu,Business,Graduate,2025
+STU-2023-220,Divine Ingabire,stu.2023.220@students.univ.edu,Computer Science,Graduate,2023
+STU-2023-221,Kevin Uwase,stu.2023.221@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-209,Aline Ishimwe,stu.2025.209@students.univ.edu,Engineering,Graduate,2025
+STU-2023-222,Diane Gatete,stu.2023.222@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2025-210,Kevin Rukundo,stu.2025.210@students.univ.edu,Computer Science,Graduate,2025
+STU-2020-136,Yves Uwase,stu.2020.136@students.univ.edu,Engineering,Undergraduate,2020
+STU-2025-211,Ruth Rukundo,stu.2025.211@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-212,Samuel Uwimana,stu.2025.212@students.univ.edu,Law,Undergraduate,2025
+STU-2024-207,Aline Byiringiro,stu.2024.207@students.univ.edu,Computer Science,Graduate,2024
+STU-2025-213,Kevin Iradukunda,stu.2025.213@students.univ.edu,Engineering,Undergraduate,2025
+STU-2022-201,Aline Twagira,stu.2022.201@students.univ.edu,Engineering,Graduate,2022
+STU-2024-208,Olivier Mukamana,stu.2024.208@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2024-209,Fabrice Twagira,stu.2024.209@students.univ.edu,Business,Undergraduate,2024
+STU-2020-137,Fabrice Mutoni,stu.2020.137@students.univ.edu,Business,Undergraduate,2020
+STU-2023-223,Emmanuel Nshuti,stu.2023.223@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-214,Ruth Mutoni,stu.2025.214@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2023-224,Ange Iradukunda,stu.2023.224@students.univ.edu,Business,Graduate,2023
+STU-2025-215,Divine Niyonzima,stu.2025.215@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2023-225,Fabrice Iradukunda,stu.2023.225@students.univ.edu,Business,Undergraduate,2023
+STU-2023-226,Esther Kamanzi,stu.2023.226@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2023-227,Kevin Twagira,stu.2023.227@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-216,Divine Byiringiro,stu.2025.216@students.univ.edu,Law,Undergraduate,2025
+STU-2024-210,Claudine Niyonzima,stu.2024.210@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2024-211,Patrick Ingabire,stu.2024.211@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2025-217,Kevin Habimana,stu.2025.217@students.univ.edu,Computer Science,Graduate,2025
+STU-2025-218,Linda Keza,stu.2025.218@students.univ.edu,Business,Undergraduate,2025
+STU-2020-138,David Keza,stu.2020.138@students.univ.edu,Engineering,Undergraduate,2020
+STU-2022-202,Divine Rukundo,stu.2022.202@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-219,Claudine Ndayisaba,stu.2025.219@students.univ.edu,Education,Undergraduate,2025
+STU-2024-212,Aline Ingabire,stu.2024.212@students.univ.edu,Engineering,Undergraduate,2024
+STU-2021-135,Eric Twagira,stu.2021.135@students.univ.edu,Law,Undergraduate,2021
+STU-2022-203,Aline Nshuti,stu.2022.203@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-228,Jean Uwimana,stu.2023.228@students.univ.edu,Business,Graduate,2023
+STU-2025-220,Divine Ingabire,stu.2025.220@students.univ.edu,Engineering,Undergraduate,2025
+STU-2020-139,Ruth Keza,stu.2020.139@students.univ.edu,Education,Undergraduate,2020
+STU-2023-229,Brian Uwase,stu.2023.229@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2020-140,Emmanuel Niyonzima,stu.2020.140@students.univ.edu,Business,Undergraduate,2020
+STU-2020-141,Diane Uwase,stu.2020.141@students.univ.edu,Business,Undergraduate,2020
+STU-2022-204,Samuel Mukamana,stu.2022.204@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2025-221,Sandrine Byiringiro,stu.2025.221@students.univ.edu,Law,Undergraduate,2025
+STU-2020-142,Kevin Rukundo,stu.2020.142@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2020-143,Olivier Keza,stu.2020.143@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2021-136,Ruth Mugisha,stu.2021.136@students.univ.edu,Education,Undergraduate,2021
+STU-2020-144,Sandrine Niyonzima,stu.2020.144@students.univ.edu,Business,Undergraduate,2020
+STU-2024-213,Diane Mugisha,stu.2024.213@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2024-214,Divine Mutoni,stu.2024.214@students.univ.edu,Business,Graduate,2024
+STU-2025-222,Grace Twagira,stu.2025.222@students.univ.edu,Engineering,Undergraduate,2025
+STU-2021-137,Samuel Nshuti,stu.2021.137@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2021-138,Claudine Kamanzi,stu.2021.138@students.univ.edu,Education,Undergraduate,2021
+STU-2024-215,Ange Uwase,stu.2024.215@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2024-216,Jean Iradukunda,stu.2024.216@students.univ.edu,Engineering,Graduate,2024
+STU-2024-217,Ange Keza,stu.2024.217@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2025-223,Emmanuel Mugisha,stu.2025.223@students.univ.edu,Engineering,Undergraduate,2025
+STU-2025-224,Claudine Keza,stu.2025.224@students.univ.edu,Engineering,Undergraduate,2025
+STU-2024-218,Brian Habimana,stu.2024.218@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-205,Esther Mukamana,stu.2022.205@students.univ.edu,Engineering,Undergraduate,2022
+STU-2025-225,Samuel Mutoni,stu.2025.225@students.univ.edu,Law,Undergraduate,2025
+STU-2024-219,Moses Uwimana,stu.2024.219@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-230,Sandrine Nshuti,stu.2023.230@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-206,Linda Mugisha,stu.2022.206@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-220,Brian Twagira,stu.2024.220@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2021-139,Esther Habimana,stu.2021.139@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2025-226,Divine Rukundo,stu.2025.226@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2025-227,Linda Uwimana,stu.2025.227@students.univ.edu,Computer Science,Graduate,2025
+STU-2024-221,Claudine Gatete,stu.2024.221@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2023-231,Eric Mukamana,stu.2023.231@students.univ.edu,Business,Undergraduate,2023
+STU-2021-140,Jean Iradukunda,stu.2021.140@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-207,Linda Byiringiro,stu.2022.207@students.univ.edu,Business,Undergraduate,2022
+STU-2022-208,Sandrine Uwase,stu.2022.208@students.univ.edu,Natural Sciences,Graduate,2022
+STU-2022-209,Patrick Kamanzi,stu.2022.209@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-232,Clarisse Habimana,stu.2023.232@students.univ.edu,Education,Graduate,2023
+STU-2025-228,Ange Iradukunda,stu.2025.228@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2024-222,Aline Mugisha,stu.2024.222@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-210,Clarisse Rukundo,stu.2022.210@students.univ.edu,Engineering,Graduate,2022
+STU-2023-233,Ruth Ingabire,stu.2023.233@students.univ.edu,Computer Science,Graduate,2023
+STU-2022-211,Olivier Niyonzima,stu.2022.211@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2020-145,Emmanuel Nshuti,stu.2020.145@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-234,Samuel Niyonzima,stu.2023.234@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2020-146,Moses Ndayisaba,stu.2020.146@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2023-235,Linda Mugisha,stu.2023.235@students.univ.edu,Business,Undergraduate,2023
+STU-2025-229,Eric Gatete,stu.2025.229@students.univ.edu,Business,Undergraduate,2025
+STU-2021-141,Linda Ingabire,stu.2021.141@students.univ.edu,Engineering,Undergraduate,2021
+STU-2021-142,Ruth Twagira,stu.2021.142@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-212,Jean Ingabire,stu.2022.212@students.univ.edu,Business,Undergraduate,2022
+STU-2024-223,Samuel Iradukunda,stu.2024.223@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2022-213,Sandrine Twagira,stu.2022.213@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-224,Linda Gatete,stu.2024.224@students.univ.edu,Business,Undergraduate,2024
+STU-2023-236,Josiane Mukamana,stu.2023.236@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-230,Aline Mutoni,stu.2025.230@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2022-214,Olivier Ingabire,stu.2022.214@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-215,Divine Mugisha,stu.2022.215@students.univ.edu,Education,Undergraduate,2022
+STU-2020-147,Samuel Keza,stu.2020.147@students.univ.edu,Law,Undergraduate,2020
+STU-2021-143,Yves Uwimana,stu.2021.143@students.univ.edu,Engineering,Undergraduate,2021
+STU-2020-148,Yves Rukundo,stu.2020.148@students.univ.edu,Engineering,Undergraduate,2020
+STU-2024-225,Claudine Nshuti,stu.2024.225@students.univ.edu,Business,Undergraduate,2024
+STU-2023-237,Yves Gatete,stu.2023.237@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2021-144,Sandrine Keza,stu.2021.144@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2023-238,Divine Twagira,stu.2023.238@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2021-145,Patrick Niyonzima,stu.2021.145@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2025-231,Esther Ingabire,stu.2025.231@students.univ.edu,Law,Undergraduate,2025
+STU-2022-216,Josiane Uwimana,stu.2022.216@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-239,Divine Twagira,stu.2023.239@students.univ.edu,Business,Undergraduate,2023
+STU-2025-232,Olivier Keza,stu.2025.232@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2023-240,Aline Ishimwe,stu.2023.240@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-226,Ange Nshuti,stu.2024.226@students.univ.edu,Business,Graduate,2024
+STU-2025-233,Aline Gatete,stu.2025.233@students.univ.edu,Engineering,Graduate,2025
+STU-2022-217,David Iradukunda,stu.2022.217@students.univ.edu,Natural Sciences,Graduate,2022
+STU-2020-149,Sandrine Niyonzima,stu.2020.149@students.univ.edu,Engineering,Undergraduate,2020
+STU-2025-234,Moses Twagira,stu.2025.234@students.univ.edu,Business,Undergraduate,2025
+STU-2022-218,Ange Mukamana,stu.2022.218@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2025-235,Esther Rukundo,stu.2025.235@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2023-241,Yves Ingabire,stu.2023.241@students.univ.edu,Natural Sciences,Graduate,2023
+STU-2025-236,David Uwimana,stu.2025.236@students.univ.edu,Natural Sciences,Graduate,2025
+STU-2024-227,Sandrine Byiringiro,stu.2024.227@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2024-228,Linda Ndayisaba,stu.2024.228@students.univ.edu,Education,Undergraduate,2024
+STU-2025-237,Jean Habimana,stu.2025.237@students.univ.edu,Law,Undergraduate,2025
+STU-2020-150,Esther Niyonzima,stu.2020.150@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-242,Eric Ingabire,stu.2023.242@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2024-229,Patrick Mugisha,stu.2024.229@students.univ.edu,Medicine & Health Sciences,Graduate,2024
+STU-2022-219,Claudine Habimana,stu.2022.219@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2025-238,Samuel Mukamana,stu.2025.238@students.univ.edu,Computer Science,Graduate,2025
+STU-2021-146,Jean Mugisha,stu.2021.146@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-220,Clarisse Mutoni,stu.2022.220@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2021-147,Moses Rukundo,stu.2021.147@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2024-230,Esther Kamanzi,stu.2024.230@students.univ.edu,Education,Graduate,2024
+STU-2022-221,Eric Gatete,stu.2022.221@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-151,Emmanuel Niyonzima,stu.2020.151@students.univ.edu,Business,Undergraduate,2020
+STU-2023-243,Aline Mukamana,stu.2023.243@students.univ.edu,Engineering,Undergraduate,2023
+STU-2021-148,Linda Rukundo,stu.2021.148@students.univ.edu,Business,Undergraduate,2021
+STU-2021-149,Grace Keza,stu.2021.149@students.univ.edu,Education,Undergraduate,2021
+STU-2020-152,Linda Mugisha,stu.2020.152@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2025-239,Olivier Twagira,stu.2025.239@students.univ.edu,Business,Undergraduate,2025
+STU-2020-153,Brian Byiringiro,stu.2020.153@students.univ.edu,Education,Undergraduate,2020
+STU-2023-244,Olivier Mugisha,stu.2023.244@students.univ.edu,Business,Undergraduate,2023
+STU-2020-154,David Kamanzi,stu.2020.154@students.univ.edu,Law,Undergraduate,2020
+STU-2025-240,Esther Mugisha,stu.2025.240@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2025-241,Brian Niyonzima,stu.2025.241@students.univ.edu,Computer Science,Graduate,2025
+STU-2025-242,Kevin Niyonzima,stu.2025.242@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2024-231,Claudine Ishimwe,stu.2024.231@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2020-155,Jean Habimana,stu.2020.155@students.univ.edu,Engineering,Undergraduate,2020
+STU-2020-156,Brian Iradukunda,stu.2020.156@students.univ.edu,Natural Sciences,Undergraduate,2020
+STU-2025-243,Yves Mutoni,stu.2025.243@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2020-157,Claudine Mukamana,stu.2020.157@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2022-222,Esther Iradukunda,stu.2022.222@students.univ.edu,Business,Undergraduate,2022
+STU-2024-232,Clarisse Nshuti,stu.2024.232@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2021-150,Yves Twagira,stu.2021.150@students.univ.edu,Business,Undergraduate,2021
+STU-2022-223,Fabrice Habimana,stu.2022.223@students.univ.edu,Business,Undergraduate,2022
+STU-2023-245,Linda Gatete,stu.2023.245@students.univ.edu,Engineering,Graduate,2023
+STU-2025-244,Moses Keza,stu.2025.244@students.univ.edu,Engineering,Undergraduate,2025
+STU-2020-158,Ruth Byiringiro,stu.2020.158@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2024-233,Jean Nshuti,stu.2024.233@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2023-246,Patrick Twagira,stu.2023.246@students.univ.edu,Business,Undergraduate,2023
+STU-2024-234,Ange Ishimwe,stu.2024.234@students.univ.edu,Education,Undergraduate,2024
+STU-2025-245,Sandrine Nshuti,stu.2025.245@students.univ.edu,Law,Undergraduate,2025
+STU-2022-224,Yves Keza,stu.2022.224@students.univ.edu,Education,Graduate,2022
+STU-2022-225,Olivier Ndayisaba,stu.2022.225@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2025-246,Yves Ndayisaba,stu.2025.246@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2022-226,Olivier Byiringiro,stu.2022.226@students.univ.edu,Computer Science,Graduate,2022
+STU-2024-235,Linda Byiringiro,stu.2024.235@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2023-247,Brian Ndayisaba,stu.2023.247@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2022-227,David Iradukunda,stu.2022.227@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2024-236,Clarisse Twagira,stu.2024.236@students.univ.edu,Engineering,Graduate,2024
+STU-2023-248,Claudine Mutoni,stu.2023.248@students.univ.edu,Engineering,Undergraduate,2023
+STU-2022-228,Yves Kamanzi,stu.2022.228@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2023-249,Olivier Keza,stu.2023.249@students.univ.edu,Business,Undergraduate,2023
+STU-2025-247,Josiane Mutoni,stu.2025.247@students.univ.edu,Law,Undergraduate,2025
+STU-2023-250,Aline Mugisha,stu.2023.250@students.univ.edu,Education,Undergraduate,2023
+STU-2024-237,Kevin Uwase,stu.2024.237@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2025-248,Esther Ingabire,stu.2025.248@students.univ.edu,Education,Undergraduate,2025
+STU-2024-238,Kevin Uwase,stu.2024.238@students.univ.edu,Law,Graduate,2024
+STU-2023-251,Kevin Iradukunda,stu.2023.251@students.univ.edu,Computer Science,Graduate,2023
+STU-2022-229,Claudine Ndayisaba,stu.2022.229@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2020-159,Aline Kamanzi,stu.2020.159@students.univ.edu,Education,Undergraduate,2020
+STU-2024-239,Yves Ishimwe,stu.2024.239@students.univ.edu,Computer Science,Graduate,2024
+STU-2022-230,Yves Ingabire,stu.2022.230@students.univ.edu,Engineering,Undergraduate,2022
+STU-2022-231,Jean Mugisha,stu.2022.231@students.univ.edu,Law,Graduate,2022
+STU-2025-249,Josiane Gatete,stu.2025.249@students.univ.edu,Education,Graduate,2025
+STU-2024-240,Diane Ingabire,stu.2024.240@students.univ.edu,Business,Undergraduate,2024
+STU-2020-160,Divine Gatete,stu.2020.160@students.univ.edu,Business,Undergraduate,2020
+STU-2022-232,Clarisse Iradukunda,stu.2022.232@students.univ.edu,Business,Graduate,2022
+STU-2022-233,Emmanuel Kamanzi,stu.2022.233@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2020-161,Kevin Niyonzima,stu.2020.161@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2023-252,Clarisse Mutoni,stu.2023.252@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-250,Clarisse Mukamana,stu.2025.250@students.univ.edu,Engineering,Undergraduate,2025
+STU-2021-151,Brian Niyonzima,stu.2021.151@students.univ.edu,Engineering,Undergraduate,2021
+STU-2021-152,Brian Ndayisaba,stu.2021.152@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2021-153,Samuel Nshuti,stu.2021.153@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2024-241,Samuel Habimana,stu.2024.241@students.univ.edu,Computer Science,Graduate,2024
+STU-2021-154,David Uwimana,stu.2021.154@students.univ.edu,Education,Undergraduate,2021
+STU-2025-251,Eric Mutoni,stu.2025.251@students.univ.edu,Computer Science,Graduate,2025
+STU-2022-234,Grace Mugisha,stu.2022.234@students.univ.edu,Arts & Humanities,Undergraduate,2022
+STU-2020-162,Sandrine Gatete,stu.2020.162@students.univ.edu,Engineering,Undergraduate,2020
+STU-2021-155,Fabrice Byiringiro,stu.2021.155@students.univ.edu,Law,Undergraduate,2021
+STU-2023-253,Jean Iradukunda,stu.2023.253@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2021-156,Brian Uwase,stu.2021.156@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2021-157,Linda Mutoni,stu.2021.157@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2023-254,Eric Uwimana,stu.2023.254@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-242,Esther Mugisha,stu.2024.242@students.univ.edu,Business,Undergraduate,2024
+STU-2022-235,Sandrine Twagira,stu.2022.235@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-255,Clarisse Ingabire,stu.2023.255@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2025-252,Sandrine Ishimwe,stu.2025.252@students.univ.edu,Law,Undergraduate,2025
+STU-2021-158,Ruth Iradukunda,stu.2021.158@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2024-243,Diane Mugisha,stu.2024.243@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2021-159,Moses Mutoni,stu.2021.159@students.univ.edu,Engineering,Undergraduate,2021
+STU-2021-160,Josiane Ishimwe,stu.2021.160@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-236,Grace Iradukunda,stu.2022.236@students.univ.edu,Engineering,Undergraduate,2022
+STU-2025-253,Fabrice Uwimana,stu.2025.253@students.univ.edu,Education,Undergraduate,2025
+STU-2024-244,Ange Ingabire,stu.2024.244@students.univ.edu,Education,Undergraduate,2024
+STU-2022-237,Diane Ndayisaba,stu.2022.237@students.univ.edu,Engineering,Undergraduate,2022
+STU-2023-256,Grace Rukundo,stu.2023.256@students.univ.edu,Engineering,Undergraduate,2023
+STU-2024-245,Clarisse Mugisha,stu.2024.245@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2023-257,Yves Mutoni,stu.2023.257@students.univ.edu,Law,Graduate,2023
+STU-2024-246,Divine Niyonzima,stu.2024.246@students.univ.edu,Law,Undergraduate,2024
+STU-2025-254,Ange Ishimwe,stu.2025.254@students.univ.edu,Business,Graduate,2025
+STU-2021-161,Fabrice Ingabire,stu.2021.161@students.univ.edu,Education,Undergraduate,2021
+STU-2022-238,Diane Rukundo,stu.2022.238@students.univ.edu,Engineering,Undergraduate,2022
+STU-2020-163,Yves Mukamana,stu.2020.163@students.univ.edu,Business,Undergraduate,2020
+STU-2023-258,Samuel Mutoni,stu.2023.258@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2021-162,Linda Mukamana,stu.2021.162@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2021-163,Yves Ishimwe,stu.2021.163@students.univ.edu,Law,Undergraduate,2021
+STU-2021-164,Emmanuel Iradukunda,stu.2021.164@students.univ.edu,Business,Undergraduate,2021
+STU-2023-259,Grace Kamanzi,stu.2023.259@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-255,Fabrice Ndayisaba,stu.2025.255@students.univ.edu,Engineering,Graduate,2025
+STU-2024-247,Moses Niyonzima,stu.2024.247@students.univ.edu,Engineering,Undergraduate,2024
+STU-2025-256,Jean Byiringiro,stu.2025.256@students.univ.edu,Law,Undergraduate,2025
+STU-2020-164,Fabrice Gatete,stu.2020.164@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2022-239,Olivier Mukamana,stu.2022.239@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2024-248,Sandrine Gatete,stu.2024.248@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2020-165,David Uwase,stu.2020.165@students.univ.edu,Medicine & Health Sciences,Undergraduate,2020
+STU-2023-260,Kevin Nshuti,stu.2023.260@students.univ.edu,Engineering,Graduate,2023
+STU-2022-240,Olivier Keza,stu.2022.240@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2022-241,David Ingabire,stu.2022.241@students.univ.edu,Medicine & Health Sciences,Graduate,2022
+STU-2025-257,Josiane Mugisha,stu.2025.257@students.univ.edu,Engineering,Undergraduate,2025
+STU-2023-261,Emmanuel Mukamana,stu.2023.261@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-242,Moses Gatete,stu.2022.242@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2023-262,Diane Niyonzima,stu.2023.262@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2022-243,Jean Mugisha,stu.2022.243@students.univ.edu,Law,Graduate,2022
+STU-2024-249,Emmanuel Ingabire,stu.2024.249@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2024-250,Kevin Uwase,stu.2024.250@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2024-251,Sandrine Habimana,stu.2024.251@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2024-252,Kevin Keza,stu.2024.252@students.univ.edu,Business,Graduate,2024
+STU-2025-258,Samuel Uwase,stu.2025.258@students.univ.edu,Law,Undergraduate,2025
+STU-2024-253,Sandrine Mukamana,stu.2024.253@students.univ.edu,Natural Sciences,Undergraduate,2024
+STU-2022-244,Brian Twagira,stu.2022.244@students.univ.edu,Education,Graduate,2022
+STU-2022-245,Claudine Mukamana,stu.2022.245@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2020-166,Yves Ishimwe,stu.2020.166@students.univ.edu,Business,Undergraduate,2020
+STU-2023-263,Divine Twagira,stu.2023.263@students.univ.edu,Education,Graduate,2023
+STU-2022-246,Samuel Ingabire,stu.2022.246@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2021-165,Ruth Uwase,stu.2021.165@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-247,Ange Ishimwe,stu.2022.247@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-264,Eric Kamanzi,stu.2023.264@students.univ.edu,Engineering,Undergraduate,2023
+STU-2023-265,Patrick Mugisha,stu.2023.265@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2022-248,Kevin Mukamana,stu.2022.248@students.univ.edu,Engineering,Undergraduate,2022
+STU-2022-249,Ruth Kamanzi,stu.2022.249@students.univ.edu,Engineering,Graduate,2022
+STU-2024-254,Eric Keza,stu.2024.254@students.univ.edu,Computer Science,Graduate,2024
+STU-2025-259,Linda Uwase,stu.2025.259@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-260,Grace Mutoni,stu.2025.260@students.univ.edu,Law,Undergraduate,2025
+STU-2021-166,Moses Kamanzi,stu.2021.166@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2022-250,Moses Gatete,stu.2022.250@students.univ.edu,Natural Sciences,Undergraduate,2022
+STU-2023-266,Jean Uwase,stu.2023.266@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-261,Kevin Mutoni,stu.2025.261@students.univ.edu,Education,Graduate,2025
+STU-2021-167,Emmanuel Mutoni,stu.2021.167@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2023-267,Esther Habimana,stu.2023.267@students.univ.edu,Business,Undergraduate,2023
+STU-2025-262,Sandrine Rukundo,stu.2025.262@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2021-168,David Twagira,stu.2021.168@students.univ.edu,Engineering,Undergraduate,2021
+STU-2023-268,Grace Nshuti,stu.2023.268@students.univ.edu,Law,Undergraduate,2023
+STU-2025-263,Claudine Ishimwe,stu.2025.263@students.univ.edu,Education,Undergraduate,2025
+STU-2024-255,Josiane Twagira,stu.2024.255@students.univ.edu,Engineering,Graduate,2024
+STU-2020-167,Ruth Uwase,stu.2020.167@students.univ.edu,Law,Undergraduate,2020
+STU-2024-256,Eric Iradukunda,stu.2024.256@students.univ.edu,Law,Undergraduate,2024
+STU-2024-257,Esther Uwimana,stu.2024.257@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2022-251,Sandrine Rukundo,stu.2022.251@students.univ.edu,Computer Science,Graduate,2022
+STU-2023-269,Ange Nshuti,stu.2023.269@students.univ.edu,Engineering,Undergraduate,2023
+STU-2025-264,Aline Gatete,stu.2025.264@students.univ.edu,Business,Undergraduate,2025
+STU-2023-270,Moses Gatete,stu.2023.270@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2024-258,Olivier Uwimana,stu.2024.258@students.univ.edu,Business,Undergraduate,2024
+STU-2024-259,Emmanuel Ishimwe,stu.2024.259@students.univ.edu,Law,Graduate,2024
+STU-2024-260,Divine Mugisha,stu.2024.260@students.univ.edu,Computer Science,Undergraduate,2024
+STU-2024-261,Linda Kamanzi,stu.2024.261@students.univ.edu,Computer Science,Graduate,2024
+STU-2024-262,Ange Uwase,stu.2024.262@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2023-271,Yves Kamanzi,stu.2023.271@students.univ.edu,Education,Graduate,2023
+STU-2021-169,Emmanuel Ingabire,stu.2021.169@students.univ.edu,Engineering,Undergraduate,2021
+STU-2021-170,Sandrine Mutoni,stu.2021.170@students.univ.edu,Engineering,Undergraduate,2021
+STU-2021-171,Moses Ingabire,stu.2021.171@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2023-272,Grace Mutoni,stu.2023.272@students.univ.edu,Business,Undergraduate,2023
+STU-2024-263,Esther Iradukunda,stu.2024.263@students.univ.edu,Education,Undergraduate,2024
+STU-2021-172,Fabrice Iradukunda,stu.2021.172@students.univ.edu,Engineering,Undergraduate,2021
+STU-2024-264,Clarisse Ingabire,stu.2024.264@students.univ.edu,Business,Undergraduate,2024
+STU-2025-265,Fabrice Uwimana,stu.2025.265@students.univ.edu,Natural Sciences,Undergraduate,2025
+STU-2021-173,David Ndayisaba,stu.2021.173@students.univ.edu,Business,Undergraduate,2021
+STU-2023-273,Josiane Twagira,stu.2023.273@students.univ.edu,Engineering,Undergraduate,2023
+STU-2021-174,Diane Mukamana,stu.2021.174@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2023-274,Linda Ingabire,stu.2023.274@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-252,Clarisse Twagira,stu.2022.252@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2023-275,Moses Mukamana,stu.2023.275@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-266,Diane Uwimana,stu.2025.266@students.univ.edu,Law,Graduate,2025
+STU-2024-265,Ruth Ishimwe,stu.2024.265@students.univ.edu,Engineering,Undergraduate,2024
+STU-2023-276,Diane Byiringiro,stu.2023.276@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-277,Diane Nshuti,stu.2023.277@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-278,Sandrine Niyonzima,stu.2023.278@students.univ.edu,Business,Undergraduate,2023
+STU-2020-168,Yves Twagira,stu.2020.168@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2021-175,Brian Habimana,stu.2021.175@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2022-253,Patrick Ndayisaba,stu.2022.253@students.univ.edu,Engineering,Undergraduate,2022
+STU-2024-266,Diane Uwase,stu.2024.266@students.univ.edu,Engineering,Graduate,2024
+STU-2025-267,Sandrine Byiringiro,stu.2025.267@students.univ.edu,Engineering,Graduate,2025
+STU-2023-279,Fabrice Uwimana,stu.2023.279@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2020-169,Josiane Kamanzi,stu.2020.169@students.univ.edu,Business,Undergraduate,2020
+STU-2022-254,Diane Mukamana,stu.2022.254@students.univ.edu,Law,Undergraduate,2022
+STU-2022-255,Jean Ingabire,stu.2022.255@students.univ.edu,Law,Undergraduate,2022
+STU-2020-170,Patrick Uwase,stu.2020.170@students.univ.edu,Business,Undergraduate,2020
+STU-2023-280,David Kamanzi,stu.2023.280@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2023-281,David Iradukunda,stu.2023.281@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-282,David Iradukunda,stu.2023.282@students.univ.edu,Medicine & Health Sciences,Graduate,2023
+STU-2020-171,Emmanuel Uwase,stu.2020.171@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2022-256,Olivier Niyonzima,stu.2022.256@students.univ.edu,Law,Undergraduate,2022
+STU-2020-172,Ruth Rukundo,stu.2020.172@students.univ.edu,Arts & Humanities,Undergraduate,2020
+STU-2020-173,Diane Ishimwe,stu.2020.173@students.univ.edu,Engineering,Undergraduate,2020
+STU-2021-176,David Rukundo,stu.2021.176@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2024-267,Ruth Gatete,stu.2024.267@students.univ.edu,Education,Graduate,2024
+STU-2024-268,Patrick Mutoni,stu.2024.268@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2021-177,Samuel Rukundo,stu.2021.177@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2021-178,Diane Nshuti,stu.2021.178@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2020-174,Claudine Iradukunda,stu.2020.174@students.univ.edu,Education,Undergraduate,2020
+STU-2024-269,Eric Byiringiro,stu.2024.269@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2024-270,Aline Kamanzi,stu.2024.270@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2024-271,Fabrice Iradukunda,stu.2024.271@students.univ.edu,Education,Graduate,2024
+STU-2022-257,Brian Mukamana,stu.2022.257@students.univ.edu,Business,Undergraduate,2022
+STU-2024-272,Claudine Niyonzima,stu.2024.272@students.univ.edu,Arts & Humanities,Undergraduate,2024
+STU-2025-268,Patrick Keza,stu.2025.268@students.univ.edu,Business,Undergraduate,2025
+STU-2021-179,David Rukundo,stu.2021.179@students.univ.edu,Education,Undergraduate,2021
+STU-2023-283,Ruth Ndayisaba,stu.2023.283@students.univ.edu,Natural Sciences,Undergraduate,2023
+STU-2022-258,Josiane Iradukunda,stu.2022.258@students.univ.edu,Medicine & Health Sciences,Undergraduate,2022
+STU-2021-180,Fabrice Mutoni,stu.2021.180@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2021-181,Eric Mutoni,stu.2021.181@students.univ.edu,Computer Science,Undergraduate,2021
+STU-2025-269,Brian Ndayisaba,stu.2025.269@students.univ.edu,Business,Undergraduate,2025
+STU-2021-182,Ange Twagira,stu.2021.182@students.univ.edu,Natural Sciences,Undergraduate,2021
+STU-2025-270,Esther Mugisha,stu.2025.270@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2021-183,Esther Habimana,stu.2021.183@students.univ.edu,Business,Undergraduate,2021
+STU-2022-259,Josiane Keza,stu.2022.259@students.univ.edu,Business,Undergraduate,2022
+STU-2023-284,Eric Iradukunda,stu.2023.284@students.univ.edu,Business,Undergraduate,2023
+STU-2025-271,Esther Twagira,stu.2025.271@students.univ.edu,Education,Undergraduate,2025
+STU-2020-175,Ange Mugisha,stu.2020.175@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2025-272,Yves Mutoni,stu.2025.272@students.univ.edu,Engineering,Undergraduate,2025
+STU-2022-260,Esther Mugisha,stu.2022.260@students.univ.edu,Computer Science,Undergraduate,2022
+STU-2023-285,Claudine Uwimana,stu.2023.285@students.univ.edu,Education,Undergraduate,2023
+STU-2020-176,Josiane Mutoni,stu.2020.176@students.univ.edu,Computer Science,Undergraduate,2020
+STU-2025-273,Kevin Uwimana,stu.2025.273@students.univ.edu,Education,Undergraduate,2025
+STU-2025-274,Josiane Nshuti,stu.2025.274@students.univ.edu,Education,Graduate,2025
+STU-2025-275,Fabrice Uwimana,stu.2025.275@students.univ.edu,Education,Undergraduate,2025
+STU-2020-177,David Mugisha,stu.2020.177@students.univ.edu,Law,Undergraduate,2020
+STU-2023-286,Ruth Ishimwe,stu.2023.286@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2025-276,Diane Keza,stu.2025.276@students.univ.edu,Engineering,Graduate,2025
+STU-2023-287,Linda Keza,stu.2023.287@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2022-261,Grace Ishimwe,stu.2022.261@students.univ.edu,Education,Undergraduate,2022
+STU-2024-273,Jean Nshuti,stu.2024.273@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2025-277,Clarisse Twagira,stu.2025.277@students.univ.edu,Medicine & Health Sciences,Graduate,2025
+STU-2025-278,Diane Mutoni,stu.2025.278@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2020-178,Fabrice Ndayisaba,stu.2020.178@students.univ.edu,Law,Undergraduate,2020
+STU-2025-279,Josiane Uwase,stu.2025.279@students.univ.edu,Engineering,Graduate,2025
+STU-2023-288,Patrick Keza,stu.2023.288@students.univ.edu,Engineering,Graduate,2023
+STU-2020-179,Clarisse Mukamana,stu.2020.179@students.univ.edu,Engineering,Undergraduate,2020
+STU-2023-289,Josiane Niyonzima,stu.2023.289@students.univ.edu,Business,Undergraduate,2023
+STU-2023-290,Divine Ndayisaba,stu.2023.290@students.univ.edu,Engineering,Graduate,2023
+STU-2022-262,Ruth Nshuti,stu.2022.262@students.univ.edu,Business,Undergraduate,2022
+STU-2024-274,Ruth Habimana,stu.2024.274@students.univ.edu,Arts & Humanities,Graduate,2024
+STU-2024-275,Grace Habimana,stu.2024.275@students.univ.edu,Engineering,Graduate,2024
+STU-2022-263,Ruth Keza,stu.2022.263@students.univ.edu,Law,Undergraduate,2022
+STU-2025-280,Linda Gatete,stu.2025.280@students.univ.edu,Medicine & Health Sciences,Undergraduate,2025
+STU-2025-281,Grace Ishimwe,stu.2025.281@students.univ.edu,Engineering,Graduate,2025
+STU-2025-282,Ruth Mutoni,stu.2025.282@students.univ.edu,Law,Undergraduate,2025
+STU-2021-184,Brian Ishimwe,stu.2021.184@students.univ.edu,Engineering,Undergraduate,2021
+STU-2020-180,David Nshuti,stu.2020.180@students.univ.edu,Law,Undergraduate,2020
+STU-2020-181,Ange Twagira,stu.2020.181@students.univ.edu,Education,Undergraduate,2020
+STU-2022-264,Ange Mugisha,stu.2022.264@students.univ.edu,Engineering,Graduate,2022
+STU-2023-291,Patrick Ndayisaba,stu.2023.291@students.univ.edu,Computer Science,Graduate,2023
+STU-2023-292,Clarisse Ingabire,stu.2023.292@students.univ.edu,Business,Undergraduate,2023
+STU-2024-276,Patrick Ingabire,stu.2024.276@students.univ.edu,Computer Science,Graduate,2024
+STU-2023-293,Patrick Mugisha,stu.2023.293@students.univ.edu,Medicine & Health Sciences,Undergraduate,2023
+STU-2023-294,Fabrice Uwimana,stu.2023.294@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2025-283,Kevin Keza,stu.2025.283@students.univ.edu,Arts & Humanities,Graduate,2025
+STU-2022-265,Kevin Nshuti,stu.2022.265@students.univ.edu,Arts & Humanities,Graduate,2022
+STU-2024-277,Jean Ingabire,stu.2024.277@students.univ.edu,Natural Sciences,Graduate,2024
+STU-2021-185,Claudine Uwase,stu.2021.185@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2021-186,David Kamanzi,stu.2021.186@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2025-284,Aline Keza,stu.2025.284@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2022-266,Samuel Rukundo,stu.2022.266@students.univ.edu,Education,Graduate,2022
+STU-2021-187,Yves Uwase,stu.2021.187@students.univ.edu,Arts & Humanities,Undergraduate,2021
+STU-2025-285,David Rukundo,stu.2025.285@students.univ.edu,Computer Science,Undergraduate,2025
+STU-2023-295,Emmanuel Mukamana,stu.2023.295@students.univ.edu,Computer Science,Graduate,2023
+STU-2024-278,Clarisse Rukundo,stu.2024.278@students.univ.edu,Medicine & Health Sciences,Undergraduate,2024
+STU-2021-188,Josiane Byiringiro,stu.2021.188@students.univ.edu,Engineering,Undergraduate,2021
+STU-2022-267,Josiane Niyonzima,stu.2022.267@students.univ.edu,Computer Science,Graduate,2022
+STU-2022-268,David Uwase,stu.2022.268@students.univ.edu,Education,Graduate,2022
+STU-2023-296,Emmanuel Twagira,stu.2023.296@students.univ.edu,Computer Science,Undergraduate,2023
+STU-2023-297,Divine Twagira,stu.2023.297@students.univ.edu,Arts & Humanities,Undergraduate,2023
+STU-2021-189,Claudine Mugisha,stu.2021.189@students.univ.edu,Medicine & Health Sciences,Undergraduate,2021
+STU-2025-286,Patrick Ingabire,stu.2025.286@students.univ.edu,Arts & Humanities,Undergraduate,2025
+STU-2024-279,Eric Gatete,stu.2024.279@students.univ.edu,Natural Sciences,Graduate,2024

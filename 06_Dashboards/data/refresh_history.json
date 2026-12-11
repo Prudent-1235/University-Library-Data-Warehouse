@@ -1,0 +1,25 @@
+[
+ {
+  "t": "2026-12-11 15:23:46",
+  "counts": {
+   "fact_book_loan": 9208,
+   "fact_digital_usage": 14182,
+   "fact_room_booking": 7421,
+   "library_usage_fact": 17894,
+   "dim_student": 1502
+  },
+  "by_dept": {
+   "ART": 1179,
+   "BUS": 1075,
+   "CS": 1219,
+   "EDU": 773,
+   "ENG": 1536,
+   "LAW": 1208,
+   "MED": 1435,
+   "SCI": 783,
+   "UNK": 0
+  },
+  "last_batch": 3,
+  "restores": 0
+ }
+]

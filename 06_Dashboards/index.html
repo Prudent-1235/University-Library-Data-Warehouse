@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library Analytics | University Library Data Warehouse</title>
+<!-- everything is local: works by double-click (file://) and with VS Code Live Server -->
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+
+<!-- ============================================================ LOGIN -->
+<section id="login" class="login-wrap">
+  <div class="login-card shadow-lg">
+    <div class="login-art">
+      <div class="brand-mark"><i class="bi bi-book-half"></i></div>
+      <h1>Library Analytics</h1>
+      <p class="lead-soft">University Library Data Warehouse: books, digital resources and study rooms in one place.</p>
+      <ul class="login-points">
+        <li><i class="bi bi-graph-up-arrow"></i> Executive, Department and Operational dashboards</li>
+        <li><i class="bi bi-funnel"></i> OLAP filters: slice, dice, drill-down, roll-up, pivot</li>
+        <li><i class="bi bi-shield-lock"></i> Role-based access, the same rules as the database</li>
+      </ul>
+      <div class="art-shapes" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+    <div class="login-form">
+      <h2>Sign in</h2>
+      <p class="text-secondary mb-4">Use your warehouse account.</p>
+      <form id="loginForm" novalidate>
+        <label class="form-label" for="u">Username</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text"><i class="bi bi-person"></i></span>
+          <input id="u" class="form-control" autocomplete="username" placeholder="e.g. dw_admin" required>
+        </div>
+        <label class="form-label" for="p">Password</label>
+        <div class="input-group mb-2">
+          <span class="input-group-text"><i class="bi bi-key"></i></span>
+          <input id="p" type="password" class="form-control" autocomplete="current-password" placeholder="Password" required>
+          <button class="btn btn-outline-secondary" type="button" id="togglePw" aria-label="Show password"><i class="bi bi-eye"></i></button>
+        </div>
+        <div id="loginErr" class="text-danger small mb-2" role="alert"></div>
+        <button class="btn btn-primary w-100 py-2 mb-4" type="submit"><i class="bi bi-box-arrow-in-right me-1"></i> Sign in</button>
+      </form>
+      <div class="demo-title">Demo accounts: click to fill</div>
+      <div class="demo-grid">
+        <button class="demo-acc" data-u="dw_admin" data-p="Admin#2026!"><i class="bi bi-person-gear"></i><b>Director</b><small>dw_admin · all data</small></button>
+        <button class="demo-acc" data-u="analyst_jane" data-p="Analyst#2026!"><i class="bi bi-bar-chart-line"></i><b>Analyst</b><small>analyst_jane · read-only</small></button>
+        <button class="demo-acc" data-u="head_cs" data-p="HeadCS#2026!"><i class="bi bi-building"></i><b>Head of CS</b><small>head_cs · own dept</small></button>
+        <button class="demo-acc" data-u="head_eng" data-p="HeadENG#2026!"><i class="bi bi-building-gear"></i><b>Head of ENG</b><small>head_eng · own dept</small></button>
+      </div>
+      <button type="button" class="btn btn-outline-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#rolesModal"><i class="bi bi-person-badge me-1"></i> Roles &amp; permissions</button>
+      <p class="tiny text-secondary mt-3 mb-0"><i class="bi bi-lock"></i> Passwords are checked against SHA-256 hashes; no password is stored in this page.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ APP SHELL -->
+<div id="app" class="d-none">
+  <!-- sidebar (fixed on large screens, slides in on small screens) -->
+  <aside id="sidebar" class="sidebar">
+    <div class="sb-brand"><span class="brand-mark sm"><i class="bi bi-book-half"></i></span><span class="sb-text">Library<b>Analytics</b></span></div>
+    <nav class="sb-nav">
+      <div class="sb-label sb-text">Dashboards</div>
+      <a href="#" class="sb-link" data-page="exec"><i class="bi bi-speedometer2"></i><span class="sb-text">Executive</span></a>
+      <a href="#" class="sb-link" data-page="dept"><i class="bi bi-buildings"></i><span class="sb-text">Department</span></a>
+      <a href="#" class="sb-link" data-page="ops"><i class="bi bi-calendar-week"></i><span class="sb-text">Operational</span></a>
+      <div class="admin-only d-none"><div class="sb-label sb-text">Admin</div>
+      <a href="#" class="sb-link" data-page="audit"><i class="bi bi-shield-exclamation"></i><span class="sb-text">Audit &amp; health</span><span class="sb-dot d-none" id="sbAlertDot"></span></a></div>
+      <div class="sb-label sb-text">Learn</div>
+      <a href="#" class="sb-link" data-page="olap"><i class="bi bi-diagram-3"></i><span class="sb-text">OLAP guide</span></a>
+    </nav>
+    <div class="sb-foot sb-text">
+      <div class="small text-white-50">Data built</div>
+      <div class="small" id="sbBuilt">-</div>
+    </div>
+  </aside>
+  <div id="sbBackdrop" class="sb-backdrop"></div>
+
+  <div class="main">
+    <!-- top navigation -->
+    <header class="topbar">
+      <button class="btn btn-icon" id="sbToggle" aria-label="Toggle menu"><i class="bi bi-list"></i></button>
+      <div class="tb-title">
+        <div class="crumb"><span>Library Analytics</span><i class="bi bi-chevron-right"></i><span id="crumbPage">Executive</span></div>
+        <h1 id="pageTitle">Executive dashboard</h1>
+      </div>
+      <span class="badge-soft d-none d-md-inline-flex" id="periodBadge"><i class="bi bi-calendar3"></i><span></span></span>
+      <button class="btn btn-icon d-xl-none" data-bs-toggle="collapse" data-bs-target="#filterBar" aria-label="Filters"><i class="bi bi-sliders"></i></button>
+      <div class="dropdown admin-only d-none">
+        <button class="btn btn-icon position-relative" data-bs-toggle="dropdown" aria-label="Alerts" id="bellBtn"><i class="bi bi-bell"></i><span class="bell-badge d-none" id="bellBadge">0</span></button>
+        <div class="dropdown-menu dropdown-menu-end shadow alert-menu" id="bellMenu"></div>
+      </div>
+      <div class="dropdown">
+        <button class="profile-btn" data-bs-toggle="dropdown" aria-expanded="false">
+          <span class="avatar" id="avatar">DA</span>
+          <span class="d-none d-md-flex flex-column text-start lh-sm"><b id="whoName">-</b><small id="whoRole">-</small></span>
+          <i class="bi bi-chevron-down small ms-1 d-none d-md-inline"></i>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end shadow profile-menu">
+          <li class="px-3 py-2"><div class="fw-semibold" id="ddName">-</div><div class="small text-secondary" id="ddUser">-</div></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#accessModal"><i class="bi bi-shield-check me-2"></i>My access</a></li>
+          <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#rolesModal"><i class="bi bi-person-badge me-2"></i>Roles &amp; permissions</a></li>
+          <li class="admin-only d-none"><a class="dropdown-item" href="#" data-goto="audit"><i class="bi bi-shield-exclamation me-2"></i>Audit &amp; health</a></li>
+          <li><a class="dropdown-item" href="#" data-goto="olap"><i class="bi bi-diagram-3 me-2"></i>OLAP guide</a></li>
+          <li><a class="dropdown-item" href="#" id="resetMenu"><i class="bi bi-arrow-counterclockwise me-2"></i>Reset filters</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item text-danger" href="#" id="signOut"><i class="bi bi-box-arrow-right me-2"></i>Sign out</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- OLAP filter bar -->
+    <section id="filterBar" class="filterbar collapse d-xl-block">
+      <div class="fgroup">
+        <div class="fhead"><span class="op op-slice">SLICE</span> Time <i class="bi bi-info-circle info" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-content="Fixes the time dimension to a period. Every card that shows activity in a period follows it. Choose a range, or a quarter or year for one exact slice."></i></div>
+        <div class="d-flex gap-2 flex-wrap">
+          <select id="fFrom" class="form-select form-select-sm" aria-label="From month"></select>
+          <span class="align-self-center small text-secondary">to</span>
+          <select id="fTo" class="form-select form-select-sm" aria-label="To month"></select>
+          <select id="fQuick" class="form-select form-select-sm" aria-label="Quick period"></select>
+        </div>
+      </div>
+      <div class="fgroup">
+        <div class="fhead"><span class="op op-drill">DRILL / ROLL</span> Detail level <i class="bi bi-info-circle info" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-content="Moves along the date hierarchy of the time charts. Day > Week > Month > Quarter > Year is a roll-up (less detail); the other way is a drill-down. Totals never change, only how finely they are split."></i></div>
+        <div class="btn-group btn-group-sm seg" id="fGran" role="group">
+          <button data-g="year">Year</button><button data-g="quarter">Quarter</button><button data-g="month">Month</button><button data-g="week">Week</button><button data-g="day">Day</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <div class="fhead"><span class="op op-dice">DICE</span> Department <i class="bi bi-info-circle info" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-content="Restricts the cube to one department. Together with user type and time it cuts a smaller sub-cube (dice). Department heads are locked to their own department, the same rule as the database views."></i></div>
+        <div class="position-relative"><select id="fDept" class="form-select form-select-sm" aria-label="Department"></select><i class="bi bi-lock-fill lock-ic d-none" id="deptLock"></i></div>
+      </div>
+      <div class="fgroup">
+        <div class="fhead"><span class="op op-dice">DICE</span> User type <i class="bi bi-info-circle info" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-content="Keeps only the selected user types. Click a chip to switch it off or on. At least one stays selected."></i></div>
+        <div class="chips" id="fUser"></div>
+      </div>
+      <div class="fgroup">
+        <div class="fhead"><span class="op op-slice">SLICE</span> Service <i class="bi bi-info-circle info" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-content="Fixes the service dimension: book loans, digital downloads, room bookings. Cards that mix services show only the selected ones; single-service cards are not affected."></i></div>
+        <div class="chips" id="fSvc"></div>
+      </div>
+      <div class="fgroup fgroup-end">
+        <button class="btn btn-sm btn-outline-secondary" id="resetBtn"><i class="bi bi-arrow-counterclockwise"></i> Reset</button>
+      </div>
+      <div class="active-view" id="activeView"></div>
+    </section>
+
+    <!-- pages -->
+    <main class="content">
+      <div id="alertBanner"></div>
+      <div id="page-exec" class="page"></div>
+      <div id="page-dept" class="page d-none"></div>
+      <div id="page-ops" class="page d-none"></div>
+      <div id="page-olap" class="page d-none"></div>
+      <div id="page-audit" class="page d-none"></div>
+    </main>
+    <footer class="foot">University Library Data Warehouse · MariaDB (XAMPP) · data read with the read-only analyst role · student IDs masked</footer>
+  </div>
+</div>
+
+<!-- My access modal -->
+<div class="modal fade" id="accessModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title"><i class="bi bi-shield-check me-2"></i>My access</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body" id="accessBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Roles & permissions modal (login page and profile menu) -->
+<div class="modal fade" id="rolesModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title"><i class="bi bi-person-badge me-2"></i>Roles and permissions</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <p class="text-secondary">The dashboard uses the same four roles as the database (<code>security_setup.sql</code>). Each person gets one role; each role gets only what that job needs (least privilege).</p>
+        <div class="table-responsive"><table class="tbl roles-tbl">
+          <thead><tr><th>Role</th><th>Accounts</th><th>Can</th><th>Cannot</th><th>How the database enforces it</th></tr></thead>
+          <tbody>
+            <tr><td><span class="pill role-admin"><i class="bi bi-person-gear"></i>Administrator</span></td><td><code>dw_admin</code></td>
+              <td><ul><li>See every page and every department</li><li>Open <b>Audit &amp; health</b>: alerts, audit log, data changes, backups</li><li>Reveal a real student ID, with a written reason</li></ul></td>
+              <td><ul><li>Reveal an ID without a reason</li><li>Hide a reveal: every one is logged</li></ul></td>
+              <td><code>role_admin</code>: all rights on the warehouse; <code>sp_reveal_student_id</code> logs to <code>audit_log</code></td></tr>
+            <tr><td><span class="pill role-analyst"><i class="bi bi-bar-chart-line"></i>Analyst</span></td><td><code>analyst_jane</code></td>
+              <td><ul><li>See every dashboard page and every department</li><li>Run any read-only query on the warehouse</li></ul></td>
+              <td><ul><li>Change or delete data</li><li>See real or encrypted student IDs (masked only)</li><li>Open the audit page or reveal IDs</li></ul></td>
+              <td><code>role_analyst</code>: SELECT only; column-level grant on <code>dim_student</code></td></tr>
+            <tr><td><span class="pill role-head"><i class="bi bi-building"></i>Department head</span></td><td><code>head_cs</code>, <code>head_eng</code>, <code>head_bus</code>, <code>head_med</code>, <code>head_law</code>, <code>head_edu</code>, <code>head_art</code>, <code>head_sci</code></td>
+              <td><ul><li>See all dashboard pages for <b>their own department</b></li><li>Compare their department with its previous period</li></ul></td>
+              <td><ul><li>Choose another department (filter locked)</li><li>See the department ranking (it shows others)</li><li>Read any table directly</li></ul></td>
+              <td><code>role_dept_head</code>: only the <code>v_dept_*</code> views, filtered by the logged-in user through <code>sec_user_department</code></td></tr>
+            <tr><td><span class="pill role-etl"><i class="bi bi-gear-wide-connected"></i>ETL service</span></td><td><code>etl_service</code></td>
+              <td><ul><li>Load and update data (the nightly ETL)</li><li>Encrypt student IDs while loading</li></ul></td>
+              <td><ul><li>Log in to the dashboard (not a person)</li><li>Drop or alter tables, grant rights</li></ul></td>
+              <td><code>role_etl</code>: SELECT, INSERT, UPDATE, DELETE only</td></tr>
+          </tbody></table></div>
+        <p class="tiny text-secondary mb-0">Every login, ETL load, ID reveal, access change and data-changing statement is audited. Passwords for the demo: see README section 5.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/echarts.min.js"></script>
+<script src="data/dw_data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
